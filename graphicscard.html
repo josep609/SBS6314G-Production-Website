@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>graphicscard</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/main.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="center">
+            <img src="./image/sbs6314g-logo.jpg" alt="sbs6314g-logo" class="site-logo">
+        </div>
+    </header>
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="AboutMe.html">AboutMe</a>
+        <a href="mainpage.html">Mainpage</a>
+        <a href="laptop.html">Laptop</a>
+        <a href="PCParts.html">PC Parts</a>
+        <div class="dropdown">
+            <button class="dropbtn">Desktop
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="IntelCpu.html">Intel</a>
+                <a href="AmdCpu.html">AMD</a>
+                <a href="graphicscard.html">GPU</a>
+                <a href="PC Case and Cooling.html">PC Case & Cooling</a>
+                <a href="Ram.html">Ram</a>
+                <a href="Storage.html">Storage</a>
+                <a href="Powersupply.html">Power Supply</a>
+            </div>
+        </div>
+        <div class="dropdown">
+            <button class="dropbtn">Openbve
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="Route.html">Route</a>
+                <a href="Trains.html">Trains</a>
+            </div>
+        </div>
+        <button id="theme-toggle" style="margin-left: auto; cursor: pointer;">Dark Mode</button>
+    </nav>
+    </header>
+    <section>
+        <div class="banner-container">
+            <img src="./image/sbs6314g-banner.jpg" alt="sbs6314g-banner" class="sbs6314g-banner">
+            <h1 style="color: yellowgreen;">Weclome to SBS6314G Prodution Website</h1>
+            <p>You will learn a lot of information from my Website</p>
+        </div>
+        <div class="controls-container">
+            <input type="text" id="gpuSearch" class="search-bar" placeholder="Type to search hardware (e.g. RTX)...">
+
+            <select id="sort-select" class="sort-dropdown">
+                <option value="default"> Default Order</option>
+                <option value="col1-asc">Brand / Type (A to Z)</option>
+                <option value="col1-desc">Brand / Type (Z to A)</option>
+                <option value="col-asc">Model / Spec (A to Z)</option>
+                <option value="col1-desc"> Model /Spec (Z to A)</option>
+            </select>
+
+            <div class="filter-buttons">
+                <button type="button" class="filter-btn sub-btn active" data-subfilter="all">Show All</button>
+                <button type="button" class="filter-btn sub-btn" data-subfilter="nvida">Nvida</button>
+                <button type="button" class="filter-btn sub-btn" data-subfilter="amd">AMD</button>
+                <button type="button" class="filter-btn sub-btn" data-subfilter="intel">Intel</button>
+            </div>
+        </div>
+        <table border="1" style="border-collapse: collapse; margin: 0 auto; min-width: 800px;">
+            <caption>GPU Table</caption>
+            <thead>
+                <tr>
+                    <th>GPU Models</th>
+                    <th>Best useCases</th>
+                    <th>Target Metric / Resolution</th>
+                    <th>Min. Power Supply (PSU)</th>
+                    <th>Recommend CPU (Intel or AMD)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr data-subfilter="nvida" data-usage="gaming Tier">
+                    <td><span class="Nvida">Nvida Geforce RTX 5090</span></td>
+                    <td>Extreme 4K Gaming, Professional AI Models & Data Pipelines</td>
+                    <td>32GB VRAM / 104+ FPS Baseline</td>
+                    <td>1000W-1200W</td>
+                    <td>AMD Rzyen 9 9950X3D / Intel Core Ultra 9 285K</td>
+                </tr>
+                <tr data-subfilter="nvida" data-usage="gaming Tier">
+                    <td><span class="Nvida">Nvida Geforce RTX 4090</span></td>
+                    <td>Extreme 4K Gaming, Professional AI Models & Data Pipelines</td>
+                    <td>24GB VRAM / 140+ FPS Baseline</td>
+                    <td>850W-1000W</td>
+                    <td>AMD Rzyen 7 7800X3D / Intel Core i9-14900K</td>
+                </tr>
+                <tr data-subfilter="amd" data-usage="gaming tier">
+                    <td><span class="amd">AMD Radeon RX 7900 XTX</span></td>
+                    <td>Native 4K Content Creation & High Refresh Gaming</td>
+                    <td>24GB VRAM / 140+ FPS Baseline</td>
+                    <td>800W-850W</td>
+                    <td>Intel Core i7-14700K / AMD Ryzen 9 7900X</td>
+                </tr>
+                <tr data-subfilter="amd" data-usage="gaming tier">
+                    <td><span class="amd">AMD Radeon RX 9070 XT</span></td>
+                    <td>Next-Gen 4K Gaming & Ray Tracing Workloads</td>
+                    <td>16GB VRAM / 90+ FPS Baseline</td>
+                    <td>750W-850W</td>
+                    <td>AMD Ryzen 7 9800X3D</td>
+                </tr>
+                <!--- 1440p / Mid-Ramg Tier-->
+                <tr data-subfilter="nvida" data-usage="gaming tier">
+                    <td><span class="Nvida">Nvida Geforce RTX 5070</span></td>
+                    <td>High Frame 1440p Gaming & Straming</td>
+                    <td>12GB VRAM / 120+ FPS Target</td>
+                    <td>650W-750W</td>
+                    <td>Intel Core Ultra 5 245K / AMD Rzyen 7 9700X</td>
+                </tr>
+                <tr data-subfilter="nvidia" data-usage="gaming tier">
+                    <td><span class="Nvida">Nvidia Geforce RTX 4070 Super</span></td>
+                    <td>Optimal 1440p Gaming with DLSS 3 Frame Generation</td>
+                    <td>12GB VRAM / 110+ FPS Target</td>
+                    <td>650W-750W</td>
+                    <td>Intel Core i5-14600K / AMD Rzyen 5 7600X</td>
+                </tr>
+                <tr data-subfilter="amd" data-usage="gaming-tier">
+                    <td><span class="amd">AMD Radeon RT 7800 XT</span></td>
+                    <td>Pure Rasxterization 1440p Gaming & Productivity</td>
+                    <td>16GB VRAM / 115+ FPS Baseline</td>
+                    <td>600W-650W</td>
+                    <td>Intel Core i5-14400F / Intel Core Ultra 5 245KF</td>
+                </tr>
+                <tr data-subfilter="nvida" data-usage="gaming-tier">
+                    <td><span class="Nvida">Nvida Geforce RTX 4060</span></td>
+                    <td>Entry-Level 1080p Gaming with Ray Tracing Features</td>
+                    <td>8GB VRAM / 90+ FPS Target</td>
+                    <td>550W-650W</td>
+                    <td>Intel Core i5-12400F / AMD Rzyen 5 5600X</td>
+                </tr>
+                <tr data-subfilter="intel" data-usage="gaming-tier">
+                    <td><span class="intel">Intel ARC B580</span></td>
+                    <td>Mid-Range 1440p Gaming, AVI Streaminh & Productivity</td>
+                    <td>12GB VRAM / 80+ FPS Target</td>
+                    <td>600W - 650W</td>
+                    <td>Intel Core i5-14400F / Core Ultra 5 245K</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+  <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>SBS6314G Productions</h3>
+                <p>Technology &bull; Computer &bull; Openbve</p>
+                <a href="https://www.youtube.com/@SBS6314G" target="_blank">Explore My Youtube Channel</a>
+            </div>
+
+            <div class="footer-col">
+                <h4>Main Pages</h4>
+                <ul class="footer links">
+                    <a href="index.html">Home</a>
+                    <a href="AboutMe.html">AboutMe</a>
+                    <a href="laptop.html">Laptop</a>
+                    <a href="mainpage.html">Mainpage</a>
+                    <a href="PCParts.html">PCParts</a>
+                </ul>
+            </div>
+            <br>
+            <div class="footer-col">
+                <ul class="footer-links">
+                    <h4>Hardware &amp; Openbve</h4>
+                    <a href="IntelCpu.html">Intel</a>
+                    <a href="AmdCpu.html">AMD</a>
+                    <a href="Motherboard.html">Motherboard</a>
+                    <a href="graphicscard.html">GPU</a>
+                    <a href="PC Case and Cooling.html">PC Case & Cooling</a>
+                    <a href="Ram.html">Ram</a>
+                    <a href="Powersupply.html">Powersupply</a>
+                    <a href="Storage.html">Storage</a>
+                    <a href="Route.html">Route</a>
+                    <a href="Trains.html">Trains</a>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SBS6314G Productions &bull; Polytechnic Web Project</p>
+        </div>
+    </footer>
+</body>
+</html>

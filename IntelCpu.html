@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intel CPU</title>
+    <link rel="Stylesheet" href="./css/style.css">
+    <script src="./js/main.js"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class = "center">
+         <img src="./image/sbs6314g-logo.jpg" alt="sbs6314g-logo" class="site-logo">
+        </div>
+    </header>
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="AboutMe.html">AboutMe</a>
+            <a href="mainpage.html">Mainpage</a>
+            <a href="laptop.html">Laptop</a>
+            <a href="PCParts.html">PCParts</a>
+            <a href="roblox.html">Roblox</a>
+            <div class="dropdown">
+                <button class="dropbtn">Desktop
+                    <i class="fa fa-caret-down"></i>
+                </button>
+                <div class="dropdown-content">
+                    <a href="IntelCpu.html">Intel</a>
+                    <a href="AmdCpu.html">AMD</a>
+                    <a href="graphicscard.html">GPU</a>
+                    <a href="PC Case and Cooling.html">PC Case & Cooling</a>
+                    <a href="Ram.html">Ram</a>
+                    <a href="Storage.html">Storage</a>
+                    <a href="Powersupply.html">Power Supply</a>
+                </div>
+            </div>
+            <div class="dropdown">
+                <button class="dropbtn">Openbve
+                    <i class="fa fa-caret-down"></i>
+                </button>
+                <div class="dropdown-content">
+                    <a href="Route.html">Route</a>
+                    <a href="Trains.html">Trains</a>
+                </div>
+            </div>
+            <button id="theme-toggle" style="margin-left: auto; cursor: pointer;">Dark Mode</button>    
+        </nav>
+    </header>
+    <section>
+        <div class="banner-container">
+            <img src="./image/sbs6314g-banner.jpg" alt="sbs6314g-banner" class="sbs6314g-banner">
+            <h1 style="color: yellowgreen;">Weclome to SBS6314G Prodution Website</h1>
+            <p>You will learn a lot of information from my Website</p>
+        </div>
+
+        <div class="controls-container">
+            <input type="text" id="cpuSearch" class="search-bar" placeholder="Type to search hardware (e.g. RTX)...">
+
+                <select id="sort-select" class="sort-dropdown">
+                    <option value="default"> Default Order</option>
+                    <option value="col0-asc">Brand / Type (A to Z)</option>
+                    <option value="col0-desc">Brand / Type (Z to A)</option>
+                    <option value="col1-asc">Model / Spec (A to Z)</option>
+                    <option value="col1-desc"> Model /Spec (Z to A)</option>
+                </select>
+
+            <div class="filter-buttons">
+                <button class="filter-btn main-btn active" data-category="all">Show All</button>
+                <button class="filter-btn main-btn" data-category="i3">Core i3</button>
+                <button class="filter-btn main-btn" data-category="i9">Core i9</button>
+                <button class="filter-btn main-btn" data-category="i7">Core i7</button>
+                <button class="filter-btn main-btn" data-category="i5">Core i5</button>
+                <button class="filter-btn main-btn" data-category="ultra">Ultra</button>
+                <button class="filter-btn main-btn" data-category="Xeon">Xeon</button>
+                <button class="filter-btn main-btn" data-category="faq">FAQ</button>
+            </div>
+        </div>
+        <table border="1" style="border-collapse: collapse; margin: 0 auto; min-width: 800px;">
+            <caption>Intel CPU</caption>
+            <thead>
+                <tr>
+                    <th>CPU Models</th>
+                    <th>Best useCases</th>
+                    <th>Cores/Threads</th>
+                    <th>Base Clock Speed</th>
+                    <th>Max Turbo Frequency</th>
+                    <th>Recommend GPU (Nvida or AMD)</th>
+                    <th>CPU Socket  </th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr data-category="i3">
+                    <td>Intel Core i3-14100F</td>
+                    <td>Budget gaminf & Daily office Workloads</td>
+                    <td>4 Cores and 8 threads (peformance Cores - 4)</td>
+                    <td>Base Clock: 3.5Ghz</td>
+                    <td>Max Turbo : 4.7Ghz</td>
+                    <td>Intel Arc A580 or AMD Radeon RX 6600</td>
+                    <td>LGA 1700 (Socket)</td>
+                </tr>
+                <tr data-category="i7">
+                    <td>Intel Core i7-14700K</td>
+                    <td>High-end gaming, streaming & Heavy mulitasking</td>
+                    <td>20 Cores (8 peformance-cores and 12 Efficent-core).28 threads</td>
+                    <td>Base Clock Speed: 3.4Ghz (Performance-core) / 2.4GHz (Effiecnt-core)</td>
+                    <td>Max Turbo:</td>
+                    <td>Nvida RTX 4070 ti or RTX 4080</td>
+                    <td>LGA 1700 (Socket)</td>
+                </tr>
+                <tr data-category="i9">
+                    <td>Intel Core i9-14900K</td>
+                    <td>Ulimtate workstation tasks, 4K/8K video editing & 3D rendering</td>
+                    <td>Cores/Thread : 24 Cores (8 Performance-core 16 Efficent-core) / 32 Thread</td>
+                    <td>Base Clock Speed:P-Core Base:3.2Ghz and E-core Base: 2.4GHz</td>
+                    <td>Max Turbo: up to 6.0 Ghz (with Thermal Velocty Boost) Up to 4.4Ghz </td>
+                    <td>Nvida Rtx 4090 / RTX 5090</td>
+                    <td>LGA 1700 (Socket)</td>
+                </tr>
+                <tr data-category="i5">
+                    <td>Intel Core i5-11400F</td>
+                    <td>Budget desktop gaming builds, everyday home office tasks, and casual streaming or video editing</td>
+                    <td>6 Cores / 12 Thread</td>
+                    <td>2.60Ghz</td>
+                    <td>up to 4.40Ghz</td>
+                    <td>Nvidia RTX 3060 / RTX 4060 / AMD Radeon RX 6600 / RX 7600 (Requires a discrete GPU as it lacks a integrated graphic)</td>
+                    <td>LGA 1700 Socket</td>
+                </tr>
+                <tr data-category="ultra">
+                    <td>Intel Ultra 5 226V</td>
+                    <td>Ultra-portable Productivity, on-the-go AI Tasks (Copilot+), exceptional battery life, and lightcasual gaming.</td>
+                    <td>8 cores / 8 threads (4 Performance-cores and 4 Low-Power Efficent-core; no Hyper-threading)</td>
+                    <td>P-cores:2.1Ghz / Low-Power E-cores:2.1Ghz</td>
+                    <td>4.5Ghz max Turbo / base up to 3.5Ghz max Turbo</td>
+                    <td>integrated Intel Arc 130V (No discrete GPU needed; or Nvida 4050 / 4060 Mobile for thin-and-light creator laptops)</td>
+                    <td>LGA 1851</td>
+                </tr>
+                <tr data-category="Xeon">
+                    <td>Intel Xeon 6369P</td>
+                    <td>is a high-speed, 8 core server processor optimized to deliver peak single-threaded perfromace while keeping expensive per core software licensing costs to a minimum</td>
+                    <th>8 Cores (8-Peformance Core) \ 16 Threads</th>
+                    <th>Base Clock Speed: 3.3GHz</th>
+                    <th>Max Turbo: 5.7GHz</th>
+                    <th>Nvida rtx 4000 Ada Generation / RTX A400</th>
+
+                </tr>
+                
+                <tr data-category="ultra">
+                    <td>Intel Core Ultra 7 265K</td>
+                    <td>High-FPS gaming builds, mulitasking and everyday Productivity</td>
+                    <td>20 Cores (8P + 12E) / 20 Threads</td>
+                    <td>3.9 GHz (P-core) / 3.3 GHz (E-core)</td>
+                    <td>NVIDA RTX 5070 Ti / RTX 5070 or AMD Radeon RX 9070 XT</td>
+                    <td>LGA 1851</td>
+                    
+                </tr>
+
+                <tr data-category="ultra">
+                    <td>Intel Core Ultra 9 285K</td>
+                    <td>Heavy 3D Rendering, 4K video editing, AI workloads and flagship Gaming</td>
+                    <td>24 Cores (8P + 16E) / 24 Threads</td>
+                    <td>3.7 GHz (P-Core) / 3.2 Ghz (E-core)</td>
+                    <td>5.7GHz</td>
+                    <td>Nvida RTX 5090 or RTX 5080 / AMD Radeon RX 7900 XTX</td>
+                    <td>LGA 1851</td>
+                    
+                </tr>
+            </tbody>
+        </table>
+        <table class="hardware-table" data-category="faq" border="3" style="border-collapse: collapse; margin: 0 auto; min-width: 800px;">
+            <caption>PC Hardware FAQ Guide</caption>
+            <thead>
+                <tr>
+                    <th>Componet</th>
+                    <th>Common Questions (FAQ)</th>
+                    <th>Short Answer</th>
+                    <th>Key Specs to check</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Intel CPU</td>
+                    <td>Which Intel processor i should get for gaming vs Productivity or Content Creation</td>
+                    <td><strong>Core Ultra 5 / i5 </strong>Models offer the best gaming Performance, while <strong>Core Ultra 7/9 or i7/i9</strong>Handle heavy video editing and mulitasking</td>
+                    <td>Socket (LGA 1851 or LGA 1700), Core/Thread count , Boost Clock Speed and integrated graphic (CPU end with F like i9-14900K lack of a iGPU)</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+      <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>SBS6314G Productions</h3>
+                <p>Technology &bull; Computer &bull; Openbve</p>
+                <a href="https://www.youtube.com/@SBS6314G" target="_blank">Explore My Youtube Channel</a>
+                <a href="https://discord.gg/ZShrbNmMc" target="_blank">Join my Discord Server</a>
+                <a href="https://discord.gg/pBkphhwxb" target="_blank">Join my Discord</a>
+            </div>
+
+            <div class="footer-col">
+                <h4>Main Pages</h4>
+                <ul class="footer links">
+                    <a href="index.html">Home</a>
+                    <a href="AboutMe.html">AboutMe</a>
+                    <a href="laptop.html">Laptop</a>
+                    <a href="mainpage.html">Mainpage</a>
+                    <a href="PCParts.html">PCParts</a>
+                </ul>
+            </div>
+            <br>
+            <div class="footer-col">
+                <ul class="footer-links">
+                    <h4>Hardware &amp; Openbve</h4>
+                    <a href="IntelCpu.html">Intel</a>
+                    <a href="AmdCpu.html">AMD</a>
+                    <a href="Motherboard.html">Motherboard</a>
+                    <a href="graphicscard.html">GPU</a>
+                    <a href="PC Case and Cooling.html">PC Case & Cooling</a>
+                    <a href="Ram.html">Ram</a>
+                    <a href="Powersupply.html">Powersupply</a>
+                    <a href="Storage.html">Storage</a>
+                    <a href="Route.html">Route</a>
+                    <a href="Trains.html">Trains</a>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SBS6314G Productions &bull; Polytechnic Web Project</p>
+        </div>
+    </footer>
+</body>
+</html>

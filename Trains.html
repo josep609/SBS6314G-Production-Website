@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SBS6314G Website</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/main.js"></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="center">
+            <img src="./image/sbs6314g-logo.jpg" alt="sbs6314g-logo" class="site-logo">
+        </div>
+    </header>
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="AboutMe.html">AboutMe</a>
+        <a href="mainpage.html">Mainpage</a>
+        <a href="PCParts.html">PCParts</a>
+        <div class="dropdown">
+            <button class="dropbtn">Desktop
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="IntelCpu.html">Intel</a>
+                <a href="AmdCpu.html">AMD</a>
+                <a href="graphicscard.html">GPU</a>
+                <a href="PC Case and Cooling.html">PC Case & Cooling</a>
+                <a href="Ram.html">Ram</a>
+                <a href="Storage.html">Storage</a>
+                <a href="Powersupply.html">PowerSupply</a>
+            </div>
+        </div>
+        <div class="dropdown">
+            <button class="dropbtn">Openbve
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="Route.html">Route</a>
+                <a href="Trains.html">Trains</a>
+            </div>
+        </div>
+        <button id="theme-toggle" style="margin-left: auto; cursor: pointer;">Dark Mode</button>
+    </nav>
+    <section>
+        <div class="banner-container">
+            <img src="image/sbs6314g-banner.jpg" alt="sbs6314g-banner" class="sbs6314g-banner">
+            <h1 style="color: yellowgreen;">Welcome to SBSs6314G Production Website</h1>
+            <p>You will learn a lot of infromation from my Website</p>
+        </div>
+
+        <div class="controls-container">
+            <input type="text" id="OpenbveTrainsSearch" class="search-bar"
+                placeholder="Type to search Openbve Trains (e.g C151 , C151A/B/C or C151D)...">
+
+            <select id="sort-select">
+                <option value="default"> Default Order</option>
+                <option value="col0-asc">Generation (1st - 7th)</option>
+                <option value="col0-desc">Generation (7th - 1st)</option>
+                <option value="col1-asc">Train Model (A - Z)</option>
+                <option value="col1-desc">Network / Lines (A-z)</option>
+            </select>
+
+            <div class="filter-group">
+                <button type="button" class="filter-btn sub-btn active" data-subfilter="all">All Trains</button>
+                <button type="button" class="filter-btn sub-btn" data-subfilter="khi">KHI</button>
+                <button type="button" class="filter-btn sub-btn" data-subfilter="sie">SIE</button>
+                <button type="button" class="filter-btn sub-btn" data-subfilter="kns">KNS</button>
+                <button type="button" class="filter-btn sub-btn" data-subfilter="ksf">KSF(A/B/C)</button>
+                <button type="button" class="filter-btn sub-btn" data-subfilter="Alstom">Alstom</button>
+                <button type="button" class="filter-btn sub-btn" data-subfilter="Bombardier" Transportation and Alstom">Bombardiers</button>
+            </div>
+        </div>
+        <table data-category="trains" border="2" style="border-collapse: collapse; margin: 0 auto; min-width: 800px;">
+            <caption>Openbve Train Fleet</caption>
+            <thead>
+                <tr>
+                    <th>Generation</th>
+                    <th>Trains Model</th>
+                    <th>Network/ Lines</th>
+                    <th>Motor Sound</th>
+                    <th>Sets</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr data-gen="khi">
+                    <th>KHI</th>
+                    <th>Kawaski Heavy Industries C151 (KHI C151</th>
+                    <th>Singapore NSEWL</th>
+                    <th>Original vintage stock, classic chopper Sound</th>
+                    <th>Set: 001/002 to 131/132</th>
+                </tr>
+                <tr data-gen="sie">
+                    <td>SIE</td>
+                    <td>Siemens AG C651</td>
+                    <td>Singapore NSEWL</td>
+                    <td>First VVVF inverter stocks on NSEWL, distinctive Siemens traction motor</td>
+                    <td>201/202 to 217/218</td>
+                </tr>
+                <tr data-gen="Kns">
+                    <td>KNS</td>
+                    <td>Kawasaki Heavy Industries & Nippon Sharyo C751B</td>
+                    <td>Singapore CGL(Changi Airport Line</td>
+                    <td>VVVF IGBT traction control</td>
+                    <td>311/312 to 351/352</td>
+                </tr>
+                <tr data-gen="KSFA" data-subfilter="ksf">
+                    <td>KSFA</td>
+                    <td>Kawasaki Heavy Industries& & CSR Qingdao Sifang C151A</td>
+                    <td>Singapore NSEWL</td>
+                    <td>Fuji Electric IGBT-VVVF traction</td>
+                    <td>Batch 1 (501/502 to 543/544) Batch 2 (545/546 to 569/570)</td>
+                </tr>
+                <tr data-gen="KSFB" data-subfilter="ksf">
+                    <td>KSFB</td>
+                    <td>Kawasaki Heavy Industries& & CSR Qingdao Sifang C151B</td>
+                    <td>Singapore NSEWL</td>
+                    <td>Fuji Electric MLR111 (x16)</td>
+                    <td>601/602 to 689/690 (Excluded 649/650)</td>
+                </tr>
+                <tr data-gen="ksf">
+                    <td>KSFC</td>
+                    <td>Kawasaki Heavy Industries& & CSR Qingdao Sifang C151C</td>
+                    <td>Singapore NSEWL</td>
+                    <td>Fuji Electric IGBT-VVVF</td>
+                    <td>701/702 to 723/724</td>
+                </tr>
+                <tr data-gen="Alstom">
+                    <td>Alstom Movia R151</td>
+                    <td>Alstom R151</td>
+                    <td>Alstom MITRAC TC1500 Sic-VVVFs</td>
+                    <td>Singapore NSEWL</td>
+                    <td>801/802 to 933/934 (Batch 1) 935/936 to 165/166 (Batch 2)</td>
+                </tr>
+                <tr data-gen="ksfb">
+                    <td>SMRT POC Train (Proof Of Concept)</td>
+                    <td>Kawasaki Heavy Industries & CSR Qingdao Sifang C151B</td>
+                    <td>Debut on North South Line</td>
+                    <td>New Monitioring system or POC Train</td>
+                    <td>649/650</td>
+                </tr>
+                <tr data-gen="Alstom">
+                    <td>CCL trains 1st to 3rd Gen</td>
+                    <td>Alstom Metrpolis C830, C830C and C851E</td>
+                    <td>Circle Line</td>
+                    <td>Alstom 4LCA 2138 (3-phase AC) - C830
+                        Alstom 3-phase AC induction -- C830C
+                        Alstom 3-phase AC induction -- C851E(Orange Livery)
+                    </td>
+                    <td>C830 Set 801 to 840
+                        C830C Set 841 to 864
+                        C851E Set 865 - 887
+                    </td>
+                <tr data-gen="Alstom">
+                    <td>NEL Trains</td>
+                    <td>Alstom Metrpolis C751A , C751C and C851E (Purple)</td>
+                    <td>North East Line</td>
+                    <td>
+                        Alstom ONIX 1500 IGBT-VVVF (C751A)
+                        Alstom OPTONIX IGBT–VVVF (C751C)
+                        Alstom OPTONIX IGBT–VVVF (C851E)
+                    </td>
+                    <td>C751A - 7001/7002 to 7049/7050
+                        C751C - 7051/7052 to 7085/7086
+                        C851E - 7087/7088 to 7097/7098
+                    </td>
+                </tr>
+                <tr data-gen="Bombardier">
+                    <td>BPLRT Trains</td>
+                    <td>Bombardier Innovia APM100 also know as CX-100
+                        Bombardier Innovia APM 100
+                        Alstom Innovia APM 300R
+                    </td>
+                    <td>Bukit Panjang Lrt Lines</td>
+                    <td>C801A - Bombardier DC Thyristoe Drive
+                        C801B - Alstom MITRAC 500 IGBT-VVVF
+                    </td>
+                    <td>
+                        C801 - 101-119
+                        C801A - 120-132 
+                        C801B - 133-151
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>SBS6314G Productions</h3>
+                <p>Technology &bull; Computer &bull; Openbve</p>
+                <a href="https://www.youtube.com/@SBS6314G" target="_blank">Explore My Youtube Channel</a>
+            </div>
+
+            <div class="footer-col">
+                <h4>Main Pages</h4>
+                <ul class="footer links">
+                    <a href="index.html">Home</a>
+                    <a href="AboutMe.html">AboutMe</a>
+                    <a href="laptop.html">Laptop</a>
+                    <a href="mainpage.html">Mainpage</a>
+                    <a href="PCParts.html">PCParts</a>
+                </ul>
+            </div>
+            <br>
+            <div class="footer-col">
+                <ul class="footer-links">
+                    <h4>Hardware &amp; Openbve</h4>
+                    <a href="IntelCpu.html">Intel</a>
+                    <a href="AmdCpu.html">AMD</a>
+                    <a href="graphicscard.html">GPU</a>
+                    <a href="PC Case and Cooling.html">PC Case & Cooling</a>
+                    <a href="Ram.html">Ram</a>
+                    <a href="Powersupply.html">Powersupply</a>
+                    <a href="Storage.html">Storage</a>
+                    <a href="Route.html">Route</a>
+                    <a href="Trains.html">Trains</a>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SBS6314G Productions &bull; Polytechnic Web Project</p>
+        </div>
+    </footer>
+</body>
+</html>

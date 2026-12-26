@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC Case & Cooling</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/main.js"></script>
+</head>
+<header class="site-header">
+        <div class = "center">
+         <img src="./image/sbs6314g-logo.jpg" alt="sbs6314g-logo" class="site-logo">
+        </div>
+</header>
+<body>
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="AboutMe.html">AboutMe</a>
+        <a href="laptop.html">Laptop</a>
+        <a href="mainpage.html">Mainpage</a>
+        <a href="PCParts.html">PC Parts</a>
+        <div class="dropdown">
+            <button class="dropbtn">Desktop
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="IntelCpu.html">Intel</a>
+                <a href="AmdCpu.html">AMD</a>
+                <a href="Motherboard.html">MotherBoard</a>
+                <a href="graphicscard.html">GPU</a>
+                <a href="PC Case and Cooling.html">PC Case & Cooling</a>
+                <a href="Ram.html">Ram</a>
+                <a href="Powersupply.html">PowerSupply</a>
+            </div>
+        </div>
+        <div class="dropdown">
+            <button class="dropbtn">Openbve
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="Route.html">Route</a>
+                <a href="Trains.html">Trains</a>
+            </div>
+        </div>
+        <button id="theme-toggle" style="margin-left: auto; cursor: pointer;">Dark Mode</button>
+    </nav>
+    <section>
+        <div class="banner-container">
+            <img src="./image/sbs6314g-banner.jpg" alt="sbs6314g-banner" class="sbs6314g-banner">
+            <h1 style="color: yellowgreen;">Weclome to SBS6314G Prodution Website</h1>
+            <p>You will learn a lot of information from my Website</p>
+        </div>
+
+        <div class="controls-container">
+            <input type="text" id="PCcaseSearch" class="search-bar" placeholder="Type to search hardware (e.g. RTX)...">
+
+            <select id="sort-select" class="sort-dropdown">
+                <option value="default"> Default Order</option>
+                <option value="col1-asc">Brand / Type (A to Z)</option>
+                <option value="col1-desc">Brand / Type (Z to A)</option>
+                <option value="col2-asc">Model / Spec (A to Z)</option>
+                <option value="col2-desc"> Model /Spec (Z to A)</option>
+            </select>
+
+            <div class="filter-buttons">
+                <button class="filter-btn main-btn active" data-category="all">Show All</button>
+                <button class="filter-btn main-btn" data-category="cases">PC Case</button>
+                <button class="filter-btn main-btn" data-category="cooling">CPU Cooler</button>
+            </div>
+            <div id="sub-filters"></div>
+        </div>
+        <table border="1" style="border-collapse: collapse; margin: 0 auto; min-width: 800px;">
+            <caption>PC Case and Cooling</caption>
+            <thead>
+                <tr>
+                    <th>Component Type</th>
+                    <th>Model Name</th>
+                    <th>Form Factor / Cooler Type</th>
+                    <th>Size & Clearence (MAX GPU / Rad Support)</th>
+                    <th>Key Features (Fans/Sockets)</th>
+                    <th>Price</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr data-category="cases" data-sub="mid tower">
+                    <td>PC Case</td>
+                    <td>CORSAIR Frame 4000D RS</td>
+                    <td>Mid Tower (ATX / Mirco-ATX)</td>
+                    <td>Max GPU: 430mm | Max Rad; 360mm</td>
+                    <td>3x RS120 PWM fans, InfiniRail fan mounnting, reverse-connector support</td>
+                    <td>$99.99</td>
+                </tr>
+                  <tr data-category="cases" data-sub="micro-atx">
+                    <td>PC Case</td>
+                    <td>NZXT H3 Flow</td>
+                    <td>Mini-Tower (Micro-ATX)</td>
+                    <td>Max GPU: 377mm | Max Rad: 280mm | Cooler: 170mm</td>
+                    <td>1x 120mm rear fan, fine mesh panels, rear-connector mATX support</td>
+                    <td>$79.99</td>
+                </tr>
+               <tr data-category="cases" data-sub="micro-atx">
+                    <td>PC Case</td>
+                    <td>Lian Li A3-mATX</td>
+                    <td>Compact Tower (Micro-ATX)</td>
+                    <td>Max GPU : 415MM | Max Red: 360mm | Cooler: 165mm</td>
+                    <td>0 included fans , 26.3L volume, full steel mesh panels</td>
+                    <td>$69.99</td>
+                </tr>
+                <tr data-category="cases" data-sub="micro-atx">
+                    <td>PC Case</td>
+                    <td>Lian Li Vector V100R Mini</td>
+                    <td>Showecase Tower (Micro-ATX)</td>
+                    <td>Max GPU: 415mm | Max-rad: 360mm | color: 178mm </td>
+                    <td>4x 120mm ARGB fans, pillarless tempered glass, GPU anti-sag bracket</td>
+                    <td>$79.99</td>
+                </tr>
+              <tr data-category="cases" data-sub="mini-itx">
+                    <td>PC Case</td>
+                    <td>NZXT H2</td>
+                    <td>Mini-ITX Case (Mini-ITX)</td>
+                    <td>Max GPU : 331mm | Max-rad: 280mm | cooler: 75mm</td>
+                    <td>20L vertical layout, PCIe riser cable included, SFX/SFX-L PSU support</td>
+                    <td>$149.99</td>
+                </tr>
+                   <tr data-category="cases" data-sub="mini-itx">
+                    <td>PC Case</td>
+                    <td>Fractal Design (SFF)</td>
+                    <td>Fractcal Terra (Adjustable Spine)</td>
+                    <td>Mini-ITX (10.4L) / Air Cooling only (1x 120mm bottom fan)</td>
+                    <td>Sliable central wall balance GPU width and CPU Cooler height; anodized aluminum with soild
+                        walnut fronts; includes PCIe 4.0 riser cable</td>
+                    <td>$179.99</td>
+                </tr>
+                <tr data-category="cases" data-sub="full tower">
+                    <td>PC Case</td>
+                    <td>Corsair 7000D Airflow</td>
+                    <td>Full-Tower (E-ATX / ATX / Mirco-ATX)</td>
+                    <td>Max GPU: 450mm | Max Rad: 420mm | Cooler: 190mm</td>
+                    <td>3x 140mm AirGuide Fans, high-airflow steel front panel, up to 12x 120mm fans</td>
+                    <td>$269.99</td>
+                </tr>
+                <tr data-category="cooler" data-sub="aio">
+                    <td>PC Cooler</td>
+                    <td>Liquid Freexer III</td>
+                    <td>Liquid Cooler (AIO)</td>
+                    <td>360mm Radiator (3 x 120mm Fans)</td>
+                    <td>High-airflow RGB fans , zero RPM slient mode, and iCUE Software lighting/Fan Contro</td>
+                </tr>
+                <tr data-category="cooler" data-sub="aio">
+                    <td>PC Cooler</td>
+                    <td></td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+       <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>SBS6314G Productions</h3>
+                <p>Technology &bull; Computer &bull; Openbve</p>
+                <a href="https://www.youtube.com/@SBS6314G" target="_blank">Explore My Youtube Channel</a>
+                <a href="https://discord.gg/ZShrbNmMc" target="_blank">Join my Discord Server</a>
+                <a href="https://discord.gg/pBkphhwxb" target="_blank">Join my Discord</a>
+            </div>
+
+            <div class="footer-col">
+                <h4>Main Pages</h4>
+                <ul class="footer links">
+                    <a href="index.html">Home</a>
+                    <a href="AboutMe.html">AboutMe</a>
+                    <a href="laptop.html">Laptop</a>
+                    <a href="mainpage.html">Mainpage</a>
+                    <a href="PCParts.html">PCParts</a>
+                </ul>
+            </div>
+            <br>
+            <div class="footer-col">
+                <ul class="footer-links">
+                    <h4>Hardware &amp; Openbve</h4>
+                    <a href="IntelCpu.html">Intel</a>
+                    <a href="AmdCpu.html">AMD</a>
+                    <a href="Motherboard.html">Motherboard</a>
+                    <a href="graphicscard.html">GPU</a>
+                    <a href="PC Case and Cooling.html">PC Case & Cooling</a>
+                    <a href="Ram.html">Ram</a>
+                    <a href="Powersupply.html">Powersupply</a>
+                    <a href="Storage.html">Storage</a>
+                    <a href="Route.html">Route</a>
+                    <a href="Trains.html">Trains</a>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SBS6314G Productions &bull; Polytechnic Web Project</p>
+        </div>
+    </footer>
+</body>
+</html>

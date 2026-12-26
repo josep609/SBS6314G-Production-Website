@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SBS6314G Website</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/main.js"></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="center">
+            <img src="./image/sbs6314g-logo.jpg" alt="sbs6314g-logo" class="site-logo">
+        </div>
+    </header>
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="AboutMe.html">AboutMe</a>
+        <a href="mainpage.html">Desktop</a>
+        <a href="laptop.html">Laptop</a>
+        <a href="PCParts.html">PCParts</a>
+        <div class="dropdown">
+            <button class="dropbtn">Desktop
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="IntelCpu.html">Intel</a>
+                <a href="AmdCpu.html">AMD</a>
+                <a href="graphicscard.html">GPU</a>
+                <a href="PC Case and Cooling.html">PC Case & Cooling</a>
+                <a href="Ram.html">Ram</a>
+                <a href="Storage.html">Storage</a>
+            </div>
+        </div>
+        <div class="dropdown">
+            <button class="dropbtn">Openbve
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="Route.html">Route</a>
+                <a href="Trains.html">Trains</a>
+            </div>
+        </div>
+        <button id="theme-toggle" style="margin-left: auto; cursor: pointer;">Dark Mode</button>
+    </nav>
+    <section>
+        <div class="banner-container">
+            <img src="image/sbs6314g-banner.jpg" alt="sbs6314g-banner" class="sbs6314g-banner">
+           <h1>Welcome to SBS6314G Production Website</h1>
+            <p>You will learn a lot of infromation from my Website and able to gain some knowledge from this website</p>
+        </div>
+
+        <div class="controls-container">
+            <input type="text" id="OpenbveRouteSearch" class="search-bar"
+                placeholder="Type to search Openbve Route (e.g C151 , C151A/B/C or C151D)...">
+
+            <select id="sort-select">
+                <option value="default">Default Order</option>
+                <option value="col0-asc">Route Name (A - Z)</option>
+                <option value="col0-desc">Route Name (Z - A)</option>
+                <option value="col1-asc">Station Code (A - Z)</option>
+                <option value="col1-desc">Station Code (Z - A)</option>
+                <option value="col2-asc">Start &amp; Terminating Station (A - Z)</option>
+                <option value="col2-desc">Start &amp; Terminating Station (Z - A)</option>
+                <option value="col3-asc">Rolling Stock (A - Z)</option>
+                <option value="col3-desc">Rolling Stock (Z - A)</option>
+            </select>
+
+            <div class="filter-group">
+                <button class="filter-btn main-btn active" data-category="all">Show All</button>
+                <button class="filter-btn main-btn" data-category="real-mrt"> Real-World MRT</button>
+                <button class="filter-btn main-btn" data-category="express">Airport / Express</button>
+                <button class="filter-btn main-btn" data-category="lrt">LRT Lines</button>
+                <button class="filter-btn main-btn" data-category="ficitional">Ficitional</button>
+            </div>
+        <table border="1" style="border-collapse: collapse; margin: 0 auto; min-width: 800px;">
+            <caption>Openbve Route</caption>
+            <thead>
+                <tr>
+                    <th>Route</th>
+                    <th>Station Code Number</th>
+                    <th>Start &amp; Terminate Station</th>
+                    <th>Rolling Stocks</th>
+                    <th>Links</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr data-category="real-mrt">
+                    <td>North South Line(NSL)</td>
+                    <td>NS1|EW24 to NS28 <br>NS28 to NS1|EW24</td>
+                    <td>Jurong East to Marina South Pier<br>Marina South Pier to Jurong East</td>
+                    <td>KSFA/B/C , KHI C151, SIE C651 , KNS C751B and Alstom R151</td>
+                    <td>Links will be Updated</td>
+                </tr> 
+                <tr data-category="ficitional">
+                    <td>North West Line (Ficitional)</td>
+                    <td>NW1|HL13 to NW10<br>NW10 to NW1|HL13</td>
+                    <td>South Coast to City Square <br>City Square to South Coast</td>
+                    <td>KSFA/B/C , C651A, R151,C151D (V1.0 for legacy Trains</td>
+                    <td><a href="https://smrtosg.github.io/releases/north-west-line.html" target="_blank">Visit SMRTG Website</a></td>
+                </tr>
+                <tr data-category="ficitional">
+                    <td>Harbourvale Line</td>
+                    <td>HL16 to HL1 <br> HL1 to HL16</td>
+                    <td>Blackton Junction to Harbourvale <br>Harbourvale to Blackton Junction</td>
+                    <td>KSFA/B/C , Alstom R151 and Others</td>
+                    <td><a href="https://smrtosg.github.io/releases/harbourvale-line.html" target="_blank">Harbourvale Line</a></td>
+                </tr>
+                <tr data-category="Express">
+                    <td>Airport Express Line</td>
+                    <td>AE1|HL14 to AE4|EF1|CS4 <br>AE4|EF1|CS4 to AE4|HL14</td>
+                    <td>Stadium to East Harbour<br> East Harbour to Stadium</td>
+                    <td>KSFA/B/C , Alstom Movia R151</td>
+                    <td><a href="https://smrtosg.github.io/releases/airport-express-line.html" target="_blank">airport-express-line</a></td>
+                </tr>
+                <tr data-category="lrt">
+                    <td>Bukit Panjang Lrt</td>
+                    <td>Service B (Counter-clockwise) BP1 -> BP7 ->BP13 ->BP1</td>
+                    <td>Service B (Counter-clockwise) Choa chu kang Via Petir to senja back to Choa Chu Kang</td>
+                    <td>C801 , C801A (2nd Gen) , C801B (3rd Gen)</td>
+                    <td>Links will be Updated</td>
+                </tr>
+                <tr data-category="real-mrt">
+                    <td>East West Line</td>
+                    <td>EW1 to EW33|EW29
+                        EW33|EW29 to EW1
+                    </td>
+                    <td>Pasir Ris to Tuas Link or Joo Koon
+                        Joo Koon or Tuas Link to Pasir Ris
+                    </td>
+                    <td>KSFA/B/C , Alstom Movia R151 , KHI , KNS or SIE</td>
+                    <td>Links will be Updated</td>
+                </tr>
+                <tr data-category="real-mrt">
+                    <td>Changi Airport Branch Line</td>
+                    <td>CG2 to EW4
+                        EW4 to CG2
+                    </td>
+                    <td>Changi Airport to Tanah Merah
+                        Tanah Merah to Changi Airport
+                    </td>
+                    <td>Alstom Movia R151 Mostly and sometime KSFA/B</td>
+                    <td><a href="https://smrtosg.github.io/releases/changi-airport-line.html" target="_blank">Visit SMRTG Website</a></td>
+                </tr>
+                <tr data-category="ficitional">
+                    <td>Sideville Line</td>
+                    <td>SL1 to SL4 <br>
+                        SL4 to SL1
+                    </td>
+                    <td>Edgeville Forest to Northpoint
+                        Northpoint to Edgeville Forest
+                    </td>
+                    <td>
+                        1.Siemens Inspiro C651E (Set 6001/6002) 
+                        <br>
+                        2.KHI C751U (Set 6000) & Alstom C965 (Set 9101/9102) Custom Transit Singapore rolling stock variants built for the line
+                        <br>
+                        3. Alstom Metropolis C751A (7013/7014) Siemens C651 and Alstom Movia R151
+                    </td>
+                    <td>Links will Update Shortly</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>SBS6314G Productions</h3>
+                <p>Technology &bull; Computer &bull; Openbve</p>
+                <a href="https://www.youtube.com/@SBS6314G" target="_blank">Explore My Youtube Channel</a>
+                <a href="https://discord.gg/ZShrbNmMc" target="_blank">Join my Discord Server</a>
+                <a href="https://discord.gg/pBkphhwxb" target="_blank">Join my Discord</a>
+            </div>
+
+            <div class="footer-col">
+                <h4>Main Pages</h4>
+                <ul class="footer links">
+                    <a href="index.html">Home</a>
+                    <a href="AboutMe.html">AboutMe</a>
+                    <a href="laptop.html">Laptop</a>
+                    <a href="mainpage.html">Mainpage</a>
+                    <a href="PCParts.html">PCParts</a>
+                </ul>
+            </div>
+            <br>
+            <div class="footer-col">
+                <ul class="footer-links">
+                    <h4>Hardware &amp; Openbve</h4>
+                    <a href="IntelCpu.html">Intel</a>
+                    <a href="AmdCpu.html">AMD</a>
+                    <a href="graphicscard.html">GPU</a>
+                    <a href="PC Case and Cooling.html">PC Case & Cooling</a>
+                    <a href="Ram.html">Ram</a>
+                    <a href="Powersupply.html">Powersupply</a>
+                    <a href="Storage.html">Storage</a>
+                    <a href="Route.html">Route</a>
+                    <a href="Trains.html">Trains</a>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SBS6314G Productions &bull; Polytechnic Web Project</p>
+        </div>
+    </footer>
+</body>
+</html>

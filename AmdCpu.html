@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AMD CPU</title>
+    <link rel="Stylesheet" href="./css/style.css">
+    <script src="./js/main.js"></script>
+</head>
+
+<body>
+   <header class="site-header">
+        <div class = "center">
+         <img src="./image/sbs6314g-logo.jpg" alt="sbs6314g-logo" class="site-logo">
+        </div>
+    </header>
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="AboutMe.html">AboutMe</a>
+            <a href="information.html">information</a>
+            <a href="mainpage.html">Mainpage</a>
+            <a href="PCParts.html">PC Parts</a>
+            <div class="dropdown">
+                <button class="dropbtn">Desktop
+                    <i class="fa fa-caret-down"></i>
+                </button>
+                <div class="dropdown-content">
+                    <a href="IntelCpu.html">Intel</a>
+                    <a href="AmdCpu.html">AMD</a>    
+                    <a href="Motherboard.html">Motherboard</a>
+                    <a href="graphicscard.html">GPU</a>
+                    <a href="PC Case and Cooling.html">PC Case & Cooling</a>
+                    <a href="Ram.html">Ram</a>
+                    <a href="Storage.html">Storage</a>
+                    <a href="Powersupply.html">Power Supply</a>
+                </div>
+            </div>
+            <div class="dropdown">
+                <button class="dropbtn">Openbve
+                    <i class="fa fa-caret-down"></i>
+                </button>
+                <div class="dropdown-content">
+                    <a href="Route.html">Route</a>
+                    <a href="Trains.html">Trains</a>
+                </div>
+            </div>
+            <button id="theme-toggle" style="margin-left: auto; cursor: pointer;">Dark Mode</button>
+        </nav>
+    </header>
+    <section>
+        <div class="banner-container">
+            <img src="./image/sbs6314g-banner.jpg" alt="sbs6314g-banner" class="sbs6314g-banner">
+            <h1 style="color: yellowgreen;">Weclome to SBS6314G Technology Website</h1>
+        </div>
+        <div class="controls-container">
+            <input type="text" id="cpuSearch" class="search-bar" placeholder="Type to search hardware (e.g. RTX)...">
+
+            <select id="sort-select" class="sort-dropdown">
+                <option value="default"> Default Order</option>
+                <option value="col1-asc">Brand / Type (A to Z)</option>
+                <option value="col1-desc">Brand / Type (Z to A)</option>
+                <option value="col-asc">Model / Spec (A to Z)</option>
+                <option value="col1-desc"> Model /Spec (Z to A)</option>
+            </select>
+            
+            <div class="filter-buttons">
+                <button class="filter-btn main-btn active" data-category="all">Show All</button>
+                <button class="filter-btn main-btn" data-category="r3">Ryzen 3</button>
+                <button class= "filter-btn main-btn" data-category="r5">Ryzen 5</button>
+                <button class="filter-btn main-btn" data-category="r9">Ryzen 9</button>
+                <button class="filter-btn main-btn" data-category="r7">Ryzen 7</button>
+                <button class="filter-btn main-btn" data-category="faq">FAQ</button>
+            </div>
+        </div>
+
+        <table border="1" style="border-collapse: collapse; margin: 0 auto; min-width: 800px;">
+            <caption>AMD CPU</caption>
+            <thead>
+                <tr>
+                    <th>CPU Models</th>
+                    <th>Best useCases</th>
+                    <th>Recommend GPU (Nvida or AMD)</th>
+                    <th>Resolution Sweet Spot</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr data-category="r3">
+                    <td>AMD Ryzen 3 4100</td>
+                    <td>Entry-Level home office & ultra budget 1080p gaming</td>
+                    <td>AND Radeon RX 6500 XT / Nvida GTX 1650</td>
+                    <td>1080p (1920 x 1080)</td>
+                </tr>
+                <tr data-category="r5">
+                    <td>AMD Ryzen 5 5500</td>
+                    <td>Budget gaming, Entry-Level streaming, & value AM4 workstation builds</td>
+                    <td>Nvida RTX 5060 or Intel Arc B580</td>
+                    <td>1080p Ultra or Entry 1440p</td>
+                </tr>
+                <tr data-category="r7">
+                    <td>AMD Ryzen 7 5700X</td>
+                    <td>Budget gaming, Entry-Level streaming, & value AM4 workstation builds</td>
+                    <td>Nvida RTX 5060 or Intel Arc B580</td>
+                    <td>1080p Ultra or Entry 1440p</td>
+                </tr>
+                <tr data-category="r7">
+                    <td>AMD Ryzen 7 7800X3D</td>
+                    <td>Best overall elite gaming peformance & Smoorg streaming</td>
+                    <td>Nvida RTX 4070 Ti / RTX 4080 Super</td>
+                </tr>
+                <tr data-category="r9">
+                    <td>AMD Ryzen 9 9500X3D</td>
+                    <td>High-end enthusiast gaming 8K videocreation, 3D rendering,and Heavy mulitasking</Video></td>
+                    <td>Nvida RTX 5090 or RTX 5080</td>
+                    <td>The Ultimate 4K Experience</td>
+                </tr>
+                <tr data-category="r9">
+                    <td>AMD Ryzen 9 7950X</td>
+                    <td>Heavy 3D rendering, video Production & engineering software</td>
+                    <td>Nvida RTX 4090 / AMD Radeon RX 7900 XTX</td>
+                </tr>
+                <tr data-category="r9">
+                    <td></td>
+                </tr>
+            </tbody>
+        </table>
+        <table class="hardware-table" data-category="faq" border="3" style="border-collapse: collapse; margin: 0 auto; min-width: 800px;">
+            <caption>PC Hardware FAQ Guide</caption>
+            <thead>
+                <tr>
+                    <th>Componet</th>
+                    <th>Common Questions (FAQ)</th>
+                    <th>Short Answer</th>
+                    <th>Key Specs to check</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>AMD CPU</td>
+                    <td>Why are AMD Ryzen X3D chips popular for gaming?</td>
+                    <td><strong>Ryzen 7 X3D</strong> chips feature stacked 3D V-Cache, which drastically boosts frame rate in CPU-Heavy games.</td>
+                    <td>Socket (AM5 for Ryxen 7000/9000), L3 Cache size, TDP Wattage</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>SBS6314G Productions</h3>
+                <p>Technology &bull; Computer &bull; Openbve</p>
+                <a href="https://www.youtube.com/@SBS6314G" target="_blank">Explore My Youtube Channel</a>
+                <a href="https://discord.gg/ZShrbNmMc" target="_blank">Join my Discord Server</a>
+                <a href="https://discord.gg/pBkphhwxb" target="_blank">Join my Discord</a>
+            </div>
+
+            <div class="footer-col">
+                <h4>Main Pages</h4>
+                <ul class="footer links">
+                    <a href="index.html">Home</a>
+                    <a href="AboutMe.html">AboutMe</a>
+                    <a href="laptop.html">Laptop</a>
+                    <a href="mainpage.html">Mainpage</a>
+                    <a href="PCParts.html">PCParts</a>
+                </ul>
+            </div>
+            <br>
+            <div class="footer-col">
+                <ul class="footer-links">
+                    <h4>Hardware &amp; Openbve</h4>
+                    <a href="IntelCpu.html">Intel</a>
+                    <a href="AmdCpu.html">AMD</a>
+                    <a href="Motherboard.html">Motherboard</a>
+                    <a href="graphicscard.html">GPU</a>
+                    <a href="PC Case and Cooling.html">PC Case & Cooling</a>
+                    <a href="Ram.html">Ram</a>
+                    <a href="Powersupply.html">Powersupply</a>
+                    <a href="Storage.html">Storage</a>
+                    <a href="Route.html">Route</a>
+                    <a href="Trains.html">Trains</a>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SBS6314G Productions &bull; Polytechnic Web Project</p>
+        </div>
+    </footer>
+</body>
+</html>

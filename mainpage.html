@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desktop PC</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/main.js"></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="center">
+            <img src="./image/sbs6314g-logo.jpg" alt="sbs6314g-logo" class="site-logo">
+        </div>
+    </header>
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="AboutMe.html">AboutMe</a>
+        <a href="mainpage.html">Mainpage</a>
+        <a href="laptop.html">Laptop</a>
+        <a href="PCParts.html">PC Parts</a>
+        <div class="dropdown">
+            <button class="dropbtn">Desktop
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="IntelCpu.html">Intel</a>
+                <a href="AmdCpu.html">AMD</a>
+                <a href="graphicscard.html">GPU</a>
+                <a href="PC Case and Cooling.html">PC Case & Cooling</a>
+                <a href="Ram.html">Ram</a>
+                <a href="Storage.html">Storage</a>
+                <a href="Powersupply.html">Power Supply</a>
+            </div>
+        </div>
+        <div class="dropdown">
+            <button class="dropbtn">Openbve
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="Route.html">Route</a>
+                <a href="Trains.html">Trains</a>
+            </div>
+        </div>
+        <button id="theme-toggle" style="margin-left: auto; cursor: pointer;">Dark Mode</button>
+    </nav>
+    </header>
+    <section>
+        <div class="banner-container">
+            <img src="./image/sbs6314g-banner.jpg" alt="sbs6314g-banner" class="sbs6314g-banner">
+            <h1 style="color: yellowgreen;">Weclome to SBS6314G Prodution Website</h1>
+            <p>You will learn a lot of information from my Website</p>
+        </div>
+        <div class="controls-container">
+            <input type="text" id="PCpartsSearch" class="search-bar" placeholder="Type to search">
+
+            <select id="sort-select" class="sort-dropdown">
+                <option value="default"> Default Order</option>
+                <option value="col1-asc">Brand / Type (A to Z)</option>
+                <option value="col1-desc">Brand / Type (Z to A)</option>
+                <option value="col-asc">Model / Spec (A to Z)</option>
+                <option value="col1-desc"> Model /Spec (Z to A)</option>
+            </select>
+
+
+            <div class="filter-buttons">
+                <button class="filter-btn main-btn active" data-category="all">Show All</button>
+                <button class="filter-btn main-btn" data-category="amd builds">AMD</button>
+                <button class="filter-btn main-btn" data-category="intel builds">Intel</button>
+                <button class="filter-btn main-btn" data-category="faq">FAQ</button>
+            </div>
+        </div>
+        <table border="1" style="border-collapse: collapse; margin: 0 auto; min-width: 800px;">
+            <caption>DIY PC Building</caption>
+            <thead>
+                <tr>
+                    <th>Central processing Unit (CPU)</th>
+                    <th>MotherBoard</th>
+                    <th>Ram</th>
+                    <th>Storage</th>
+                    <th>CPU Cooler</th>
+                    <th>Power Supply (PSU)</th>
+                    <th>PC Case</th>
+                    <th>GPU - Graphics Card</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr data-category="AMD builds">
+                    <th>CPU:AMD Ryzen 5 9600X (6 Cores / 12 Thread)</th>
+                    <th>Gigabyte B650 Aorus Elite AX V2 (ATX)</th>
+                    <th>RAM Memory- 32GB (2 X 16GB) DDR5 CL30</th>
+                    <th>Storage - 1TB or 2TB or 4TB PCle 4.0 NVMe SSD</th>
+                    <th>Thermalright Peerless Assassin 120 SE</th>
+                    <th>750W 80+ Gold Certified (Fully Modular)</th>
+                    <th>PC Case: NZXT H6 Flow</th>
+                    <th>AMD Radeon RX 7800 XT (16GB)</th>
+                </tr>
+                <tr data-category="Intel Builds">
+                    <th>CPU: Intel Core Ultra 5 245K (14 Cores/14 Threads)</th>
+                    <th>MotherBoard: Gigabyte Z890 UD WIFI(or B860 variant for non-z overclocking)</th>
+                    <th>RAM Memory-32GB (2 x 16GB) DDR5-6000 CL30</th>
+                    <th>Storage: 1TB or 2TB PCle Gen 4 NVMe M.2 SSD</th>
+                    <th>Thermalright Peerless Assassin 120 SE</th>
+                    <th>850W 80+ Gold Certified (Fully Modular)</th>
+                    <th>Montecg AIR 903 MAX</th>
+                    <th>Nvida RTX 5060(16GB)</th>
+                </tr>
+                <tr data-category="AMD builds">
+                    <th>CPU: AMD Ryzen 7 7800X3D</th>
+                    <th>MotherBoard: ROG Strix X870-A Gaming Wifi or Gigabyte B650M Gaming Plus Wifi (supportin
+                    <th>Memory (RAM): 32GB (2x 16GB) DDR5-6000MHz CL30</th>
+                    <th>Storage (SSD): 500GB , 1TB or 2TB PCle Gen 5 or Gen 4 M,2 NVMe SSD)</th>
+                    <th>Cooler MAster Hyper 212 Spectrum V3</th>
+                    <th>Power Supply:</th>
+                    <th>PC Case:</th>
+                    <th>GPU:Nvidia Gefore RTX 5070 Ti or AMD Radeon RTX 9070 XT</th>
+                </tr>
+                <tr data-builds="Intel builds">
+                    <th>CPU:Intel Core i5-11400F (6 cores, 12 threads, 2.6Ghz Base / 4.4Ghz Boost)</th>
+                    <th>MotherBoard: Asus Prime H510M or Asus TUF Gaming</th>
+                    <th>Memory (RAM): 16GB (1x16GB or 2 x 8GB) DDR4 3200MHz(such as kingston Fury beast) Dual channel is
+                        recommend for better gaming bandwith</th>
+                    <th>Storage : 1TB NVMe M.2 SSD(such as fast Gen3 or Gen4 NVMe Drive) for quick boot time and game
+                        assest streaming</th>
+                    <th>CPU Cooler: Stock Cooler came with the CPU</th>
+                    <th>Power Supply: 550W to 650W 80+ Bronze/Gold Certified Power Supply(e.g DeepCool PLD550D)</th>
+                    <th>PC Case:DeepCool CC560 V2 (ATX): Best Budget choice for full-sized ATX MotherBoard</th>
+                    <th>GPU: Nvida Gefore RTX 3050 or RTX 3060/3060 Ti</th>
+                </tr>
+                <tr data-category="AMD builds">
+                    <th>CPU: AMD Ryzen 9 9500X3D</th>
+                    <th>MotherBoard: AMD X870E Chipset (AMD 5 Socket)</th>
+                    <th>Memory Ram: 64GB (2x32GB) DDR5-6000MHz CL30</th>
+                    <th>Storage : 1TB PCle Gen 5.0 NVMe M.2 SSD</th>
+                    <th>CPU Cooler: Arctic Liquid Freezer lll Pro 360</th>
+                    <th>Power Supply: Seasonic FOCUS GX-1000 or Corsair Shift Series)</th>
+                    <th>PC Case: Fractal Design North XL</th>
+                    <th>GPU: Nvida Geforce RTX 5090 or RTX 5080 / AMD Radoen 9070 XT</th>
+                </tr>
+                <tr data-category="Intel Build">
+                    <th>CPU : Intel Core Ultra 5 225H/245K</th>
+                    <th>MotherBoard: Compatible LGA-series board(such as B860 or Z-series chipset supporting DDR5 Memory
+                    </th>
+                    <th>Memory (RAM):32GB DDR5 (6400MHz or higher Recommended for optimal speed)</th>
+                    <th>Storage: 1TB or 2TB PCle Gen4/Gen5 NVMe M.2 SSD</th>
+                    <th>CPU Cooler: Noctua NH-D15 G2</th>
+                    <th>Power Supply:750W to 850W 80+ Gold Certified modular power Supply</th>
+                    <th>Lian Li O11D Mini V2 Flow</th>
+                    <th>GPU: Nvida Gefore RTX 5070 / 5080</th>
+                </tr>
+            </tbody>
+        </table>
+        <br>
+        <table class="hardware-table" data-category="faq" border="3"
+            style="border-collapse: collapse; margin: 0 auto; min-width: 800px;">
+            <caption>PC Builds FAQ</caption>
+            <thead>
+                <tr>
+                    <th>Topic</th>
+                    <th>Questions</th>
+                    <th>Answer &amp; Recommended Guide</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th>CPU - Central Processing Unit</th>
+                    <th>How Do i check if my cpu is compitable with the motherboard i get</th>
+                    <th>Check the CPU socket and chipset and also motherboard, Example AMD 7000 and 9000 series use
+                    AM5 Plaftorm which require AM5 MotherBoard , while Intel Core Ultra (Series 2) CPUs use <strong>LGA
+                        1851</strong> and 12 to 14th Gen Intel CPUs use <strong>LGA 1700</strong></p></th>
+                </tr>
+                <tr>
+                    <th>GPU - graphicscard</th>
+                    <th>Will my graphicscard and motherboard fit inside my PC case?</th>
+                    <th>Verify Two Things: is the motherboard form factor (ATX, Mirco-ATX or Mini-ITX) supported by your case
+                    and the maximum GPU length in millimeters listed in your case specs</th>
+                </tr>
+                <tr>
+                    <th>PC</th>
+                    <th>My PC turns on, but there is no display on the monitor. What should I Checks?</th>
+                    <th>Make sure your monitor cable is plugged directly into the <strong>graphicscard (GPU)</strong> ports
+                    rather than motherboard I/O Panel, and double-check that your RAM sticks are fully clicked into
+                    place.</th>
+                </tr>
+                <tr>
+                    <th>Ram</th>
+                    <th>Should I choose DDR4 or DDR5 RAM?</th>
+                    <th>Modern Plaftorm like AMD AM5 and Intel LGA 1851 only support DDR5. Older Plaftorm like LGA 1700
+                    support either DDR4 or DDR5 depending on the exact motherboard model—check the board specs before
+                    purchase it.</th>
+                </tr>
+                <tr>
+                    <th>Power Supply (PSU)</th>
+                    <th>How much wattage do I need for my power supply to able to work with my GPU and MotherBoard</th>
+                    <th>Add up both CPU and GPU total wattage than after that add at least <strong>150W to 200W of
+                        headroom</strong>for power spikes and future upgrades. Aim for an 80+ Gold rated unit from a
+                    reilable brand.</th>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>SBS6314G Productions</h3>
+                <p>Technology &bull; Computer &bull; Openbve</p>
+                <a href="https://www.youtube.com/@SBS6314G" target="_blank">Explore My Youtube Channel</a>
+                <a href="https://discord.gg/ZShrbNmMc" target="_blank">Join my Discord Server</a>
+                <a href="https://discord.gg/pBkphhwxb" target="_blank">Join my Discord</a>
+            </div>
+
+            <div class="footer-col">
+                <h4>Main Pages</h4>
+                <ul class="footer links">
+                    <a href="index.html">Home</a>
+                    <a href="AboutMe.html">AboutMe</a>
+                    <a href="laptop.html">Laptop</a>
+                    <a href="mainpage.html">Mainpage</a>
+                    <a href="PCParts.html">PCParts</a>
+                </ul>
+            </div>
+            <br>
+            <div class="footer-col">
+                <ul class="footer-links">
+                    <h4>Hardware &amp; Openbve</h4>
+                    <a href="IntelCpu.html">Intel</a>
+                    <a href="AmdCpu.html">AMD</a>
+                    <a href="graphicscard.html">GPU</a>
+                    <a href="PC Case and Cooling.html">PC Case & Cooling</a>
+                    <a href="Ram.html">Ram</a>
+                    <a href="Powersupply.html">Powersupply</a>
+                    <a href="Storage.html">Storage</a>
+                    <a href="Route.html">Route</a>
+                    <a href="Trains.html">Trains</a>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SBS6314G Productions &bull; Polytechnic Web Project</p>
+        </div>
+    </footer>
+</body>
+</html>

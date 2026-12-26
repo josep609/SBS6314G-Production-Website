@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MotherBoard</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/main.js"></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="center">
+            <img src="./image/sbs6314g-logo.jpg" alt="sbs6314g-logo" class="site-logo">
+        </div>
+    </header>
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="AboutMe.html">AboutMe</a>
+        <a href="laptop.html">Laptop</a>
+        <a href="mainpage.html">Mainpage</a>
+        <a href="PCParts.html">PC Parts</a>
+        <div class="dropdown">
+            <button class="dropbtn">Desktop
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="IntelCpu.html">Intel</a>
+                <a href="AmdCpu.html">AMD</a>
+                <a href="Motherboard.html">MotherBoard</a>
+                <a href="graphicscard.html">GPU</a>
+                <a href="PC Case and Cooling.html">PC Case & Cooling</a>
+                <a href="Ram.html">Ram</a>
+                <a href="Powersupply.html">Powersupply</a>
+            </div>
+        </div>
+        <div class="dropdown">
+            <button class="dropbtn">Openbve
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="Route.html">Route</a>
+                <a href="Trains.html">Trains</a>
+            </div>
+        </div>
+        <button id="theme-toggle" style="margin-left: auto; cursor: pointer;">Dark Mode</button>
+    </nav>
+    <section>
+        <div class="banner-container">
+            <img src="./image/sbs6314g-banner.jpg" alt="sbs6314g-banner" class="sbs6314g-banner">
+            <h1 style="color: yellowgreen;">Weclome to SBS6314G Prodution Website</h1>
+            <p>You will learn a lot of information from my Website</p>
+        </div>
+        <div class="controls-container">
+            <input type="text" id="MotherboardSearch" class="search-bar"
+                placeholder="Type to search hardware (e.g. RTX)...">
+
+            <select id="sort-select" class="sort-dropdown">
+                <option value="default"> Default Order</option>
+                <option value="col0-asc">Brand / Type (A to Z)</option>
+                <option value="col0-desc">Brand / Type (Z to A)</option>
+                <option value="col1-asc">Model / Spec (A to Z)</option>
+                <option value="col1-desc"> Model /Spec (Z to A)</option>
+                <option value="col3-asc">Form Factor / Size (A to Z)</option>
+                <option value="col3-desc">Form Factor / Size (Z to A)</option>
+            </select>
+
+            <div class="filter-buttons">
+                <button class="filter-btn main-btn active" data-category="all">Show All</button>
+                <button class="filter-btn main-btn" data-category="e-atx">E-ATX</button>
+                <button class="filter-btn main-btn" data-category="atx">ATX</button>
+                <button class="filter-btn main-btn" data-category="micro-atx">Micro-ATX</button>
+                <button class="filter-btn main-btn" data-category="mini-itx">Mini-ITX</button>
+                <button class="filter-btn main-btn" data-category="faq">FAQ</button>
+            </div>
+
+            <div id="Socket-filters" class="filter-buttons" style="margin: 10px;">
+                <button type="button" class="filter-btn sub-btn active" data-subfilter="all">All Sockets</button>
+                <button type="button" class="filter-btn sub-btn" data-subfilter="am4">AMD AM4</button>
+                <button type="button" class="filter-btn sub-btn" data-subfilter="am5">AMD AM5</button>
+                <button type="button" class="filter-btn sub-btn" data-subfilter="lga 1851">Intel LGA 1851</button>
+                <button type="button" class="filter-btn sub-btn" data-subfilter="lga 1700">Intel LGA 1700</button>
+            </div>
+        </div>
+        <table id="hardware-table" border="1" style="border-collapse: collapse; margin: 0 auto; min-width: 800px;">
+            <caption>MotherBoard Form Factors Guide</caption>
+            <thead>
+                <tr>
+                    <th>Brands</th>
+                    <th>Motherboard Models</th>
+                    <th>Platform & Socket</th>
+                    <th>Form Factor</th>
+                    <th>Key Features</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr data-category="atx">
+                    <td>ASUS</td>
+                    <td>ROG Crosshair X870E Hero</td>
+                    <td>AMD (Socket AM5)</td>
+                    <td>ATX</td>
+                    <td>flagship gaming board with PCIe 5.0, Wi-Fi 7, USB4, and heavy VRM cooling</td>
+                </tr>
+                <tr data-category="atx">
+                    <td>MSI</td>
+                    <td>MAG Z890 Tomahawk Wi-Fi</td>
+                    <td>Intel (Socket LGA 1851)</td>
+                    <td>ATX</td>
+                    <td>Strong mid-to-high-end value for Core Ultra CPUs with 4 M.2 slots and WI-FI,7</td>
+                </tr>
+                <tr data-category="micro-atx">
+                    <td>Gigabyte</td>
+                    <td>B650M AORUS Elite AX</td>
+                    <td>AMD (Socket AM5)</td>
+                    <td>Micro-ATX</td>
+                    <td>Compact Mid-Range board with DDR5 support, built-in WI-FI 6E, and soild thermal armor</td>
+                </tr>
+                <tr data-category="mini-itx">
+                    <td>ASROCK</td>
+                    <td>Z790M - ITX WI-FI</td>
+                    <td>Intel (Socket LGA 1700)</td>
+                    <td>Mini-ITX</td>
+                    <td>Ultra-compact Small Form Factor (SFF) board with dual M.2 slots and DDR5 support</td>
+                </tr>
+                <tr data-category="e-atx">
+                    <td>MSI</td>
+                    <td>MEG Z790 Godlike Max</td>
+                    <td>Intel (Socket LGA 1700)</td>
+                    <td>E-ATX</td>
+                    <td>Enthusiast flagship board with extreme overclocking power delivery 7 M.2 Slots, and M-Vision
+                    </td>
+                </tr>
+                <tr data-category="mini-itx">
+                    <td>ASUS</td>
+                    <td>ROG Strix B650E-I Gaming WI-FI</td>
+                    <td> AMD (Socket AM5)</td>
+                    <td>Mini-ITX</td>
+                    <td> High-end compact Ryzen board with PCIe 5.0 GPU and M.2 support from SFF gaming builds</td>
+                </tr>
+                <tr data-category="e-atx">
+                    <td>ASROCK</td>
+                    <td>X870E Taichi</td>
+                    <td>AMD(Socket AM5)</td>
+                    <td>E-ATX</td>
+                    <td>Flagship Rzyen board with 24-phase VRM, dual USB4, WI-FI, and 4 M.2 slots</td>
+                </tr>
+                <tr data-category="atx">
+                    <td>ASUS</td>
+                    <td>ROG Maximus Z890 Hero</td>
+                    <td>Intel Socket (LGA 1851)</td>
+                    <td>ATX</td>
+                    <td>Enthusiast Core ultra board with Thunderbolt 4, PCIe 5.0 , Wi-Fi 7 and heavy VRM Cooling</td>
+                </tr>
+                <tr data-category="atx">
+                    <td>MSI</td>
+                    <td>MAG X870 Tomahawk Wifi</td>
+                    <td>AMD (Socket AM5)</td>
+                    <td>ATX</td>
+                    <td>High-value Ryzen gaming board with 5G LAN , WI-FI 7 , USB4, and 4 M.2 SSD slots</td>
+                </tr>
+                <tr data-category="atx">
+                    <td>Gigabyte</td>
+                    <td>B860 AORUS Elite Wifi</td>
+                    <td>Intel (Socket LGA 1851)</td>
+                    <td>ATX</td>
+                    <td>Mid-range Core Ultra board with DDR5 support, Wi-FI 7, and toolless M.2 heatsinks</td>
+                </tr>
+                <tr data-category="micro-atx">
+                    <td>MSI</td>
+                    <td>MAG B860M Mortar Wifi</td>
+                    <td>Intel (Socket LGA 1851)</td>
+                    <td>Mirco-ATX</td>
+                    <td>Compact Core Ultra board with Thunderbolt 4, 5G LAN , Wi-fi 7 , PCIe 5.0 Slot</td>
+                </tr>
+                <tr data-category="Mirco-ATX">
+                    <td>ASUS</td>
+                    <td>TUF Gaming B850-Plus Wifi</td>
+                    <td>AMD (Socket AM5)</td>
+                    <td>Mirco-ATX</td>
+                    <td>Durable compact Ryzen Board with PCIe 5.0 x16, 3 M.2 slot and 2.5Gb Ethernet</td>
+                </tr>
+                <tr data-category="mini-itx">
+                    <td>Gigabyte</td>
+                    <td>Z890I AORUS Ultra</td>
+                    <td>Intel (Socket LGA 1851)</td>
+                    <td>Mini-ITX</td>
+                    <td>High-end SFF Core ultra board with Thunderbolt 4, Wi-Fi 7, PCIe 5.0 M.2 Support</td>
+                </tr>
+                <tr data-category="atx">
+                    <td>MSI</td>
+                    <td>B550-A PRO</td>
+                    <td>AMD (Socket AM4)</td>
+                    <td>ATX</td>
+                    <td>Popular budget ryzen 500 board with DDR4 Ram support, PCIe 4.0 and dual M.2 slots</td>
+                </tr>
+                <tr data-category="atx">
+                    <td>Gigabyte</td>
+                    <td>B760 Gaming X AX</td>
+                    <td>Intel (Socker LGA 1700)</td>
+                    <td>ATX</td>
+                    <td>Entry-Level ATX gaming board with DDR5 support, Wi-FI 6E and 3 PCIe 4.0 M.2 Slotsss</td>
+                </tr>
+                <tr data-category="micro-atx">
+                    <td>ASROCK</td>
+                    <td>B650M Pro RS Wifi</td>
+                    <td>AMD (Socket AM5)</td>
+                    <td>Mirco-ATX</td>
+                    <td>Best Value budget AM5 Board with DDR5 support, Wi-Fi 6E, and triple M.2 Storage</td>
+                </tr>
+                <tr data-category="micro-atx">
+                    <td>ASUS</td>
+                    <td>Prime B550M-A Wifi II</td>
+                    <td>AMD (Socket AM4)</td>
+                    <td>Mirco-ATX</td>
+                    <td>Entry-Level compact Ryzen 5000 board with DDR4 support, Wi-Fi6, and PCIe 4.0</td>
+                </tr>
+                <tr data-category="mini-itx">
+                    <td>Gigabyte</td>
+                    <td>B550I AORUS PRO AX</td>
+                    <td>AMD (Socket AM4)</td>
+                    <td>Mini-ITX</td>
+                    <td>Compact SFF Board for Ryzen 5000 builds with DDR4, Wi-fi 6, and strong VRM cooling</td>
+                </tr>
+                <tr data-category="atx">
+                    <td>Gigabyte</td>
+                    <td>B760 Gaming X AV</td>
+                    <td>Intel (Socket LGA 1700)</td>
+                    <td>ATX</td>
+                    <td>Budget-friendly ATX gaming board featuring DDR5 memeory support, three PCIe 4.0 M.2 Slots and
+                        built in WI-FI 6E</td>
+                </tr>
+                <tr data-category="atx">
+                    <td>ASUS</td>
+                    <td>ROG Crosshair X870E Hero</td>
+                    <td>AMD (Socket AM5)</td>
+                    <td>ATX</td>
+                    <td>PCIe 5.0, Wi-fi 7 , USB4, heavy VRM Cooling</td>
+                </tr>
+                <tr data-category="atx">
+                    <td>MSI</td>
+                    <td>MAG Z890 Tomahawk Wi-FI</td>
+                    <td>Intel (Socket LGA 1851)</td>
+                    <td>ATX</td>
+                    <td>4 M.2 Slots</td>
+                </tr>
+            </tbody>
+        </table>
+        <br>
+        <table id="faq-table" border="3" style="border-collapse: collapse; margin: 0 auto; min-width: 800px;">
+            <caption>How to Choose a Correct Motherboards</caption>
+            <thead>
+                <tr>
+                    <th>Step</th>
+                    <th>What to Check</th>
+                    <th>Key Details &amp; Examples</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr data-category="faq">
+                    <td><strong>1. Match CPU Socket &amp; chipset</strong></td>
+                    <td>Processor compatibility and chipset tier</td>
+                    <td>
+                        <strong>Socket:</strong>AMD Rzyen 7000/9000 uses AM5 Socket (Rzyen 5000 uses) a AM4 Socket;
+                        Intel Core Ultra uses a LGA 1851 for (12th to 14th Gen CPU) use LGA 1700
+                        <strong>Chipset:</strong> Higher Tier (X870E,Z890) support overclocking and extra lanes; mid
+                        range (B850 or B860) offers best value
+                        <strong>VRMs:</strong> High-wattage CPUs need strong VRM cooling for stability
+                    </td>
+                </tr>
+                <tr data-category="faq">
+                    <td><strong>2.Check Form Facots &amp; Case Fit</strong></td>
+                    <td>Physical board size vs . PC case support</td>
+                    <td>
+                        <strong>E-ATX:</strong>Largest; for full-tower enthusiast builds <br>
+                        <strong>ATX:</strong> Standard Size; best balance of slots and cooling <br>
+                        <strong>Mirco-ATX:</strong> Compact; fewer PCIe slots, fits mid/small Case <br>
+                        <strong>Mini-ITX:</strong> Ultra-compact (SFF); usually 2 Ram or 4 Ram slots and 2 PCIe Slot
+                        <br>
+                    </td>
+                </tr>
+                <tr data-category="faq">
+                    <td><strong>3. Verify RAM compatibility</strong></td>
+                    <td>Memory generation, slot count and max speed</td>
+                    <td>
+                        <strong></strong> Check if the board support DDR4 or DDR5 Ram (Is not interchangeable)
+                        <strong>Capacity &amp; Speed:</strong>Check max support MHz (EXPO?XMP) and whenther the board
+                        have 2 or 4 DIMM Slots
+                    </td>
+                </tr>
+                <tr data-category="faq">
+                    <td>4. Storage &amp; Expansion Slots</td>
+                    <td>M.2 NVMe slot, SATA Ports and PCIe Lane</td>
+                    <td>
+                        <strong>M.2 Slots:</strong> Look out for the PCIe 4.0 or 5.0 with built-in heatsinks for fast
+                        NVMe SSDs. make sure is SATA or PCIe<br>
+                    </td>
+                </tr>
+                <tr data-category="faq">
+                    <td>5. Connectivity &amp; Networking</td>
+                    <td>USB ports , Type C Ports Ethernet Speeds and WI-FI</td>
+                    <td>
+                        <strong>Networking:</strong> Look out for 2.5gb Ethernet and built-in wifi 6E orr Wi-FI 7(Which
+                        also adds Bluetooth).
+                        <strong>Rear I/O:</strong>Ensure enough USB-A and high soeed USB-C ports for your peripherals
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>SBS6314G Productions</h3>
+                <p>Technology &bull; Computer &bull; Openbve</p>
+                <a href="https://www.youtube.com/@SBS6314G" target="_blank">Explore My Youtube Channel</a>
+            </div>
+
+            <div class="footer-col">
+                <h4>Main Pages</h4>
+                <ul class="footer links">
+                    <a href="index.html">Home</a>
+                    <a href="AboutMe.html">AboutMe</a>
+                    <a href="laptop.html">Laptop</a>
+                    <a href="mainpage.html">Mainpage</a>
+                    <a href="PCParts.html">PCParts</a>
+                </ul>
+            </div>
+            <br>
+            <div class="footer-col">
+                <ul class="footer-links">
+                    <h4>Hardware &amp; Openbve</h4>
+                    <a href="IntelCpu.html">Intel</a>
+                    <a href="AmdCpu.html">AMD</a>
+                    <a href="Motherboard.html">Motherboard</a>
+                    <a href="graphicscard.html">GPU</a>
+                    <a href="PC Case and Cooling.html">PC Case & Cooling</a>
+                    <a href="Ram.html">Ram</a>
+                    <a href="Powersupply.html">Powersupply</a>
+                    <a href="Storage.html">Storage</a>
+                    <a href="Route.html">Route</a>
+                    <a href="Trains.html">Trains</a>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SBS6314G Productions &bull; Polytechnic Web Project</p>
+        </div>
+    </footer>
+</body>
+
+</html>

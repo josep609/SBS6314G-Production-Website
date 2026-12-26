@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>laptop</title>
+    <link rel = "stylesheet" href = "./css/style.css">
+    <script src = "./js/main.js"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class = "center">
+         <img src="./image/sbs6314g-logo.jpg" alt="sbs6314g-logo" class="site-logo">
+        </div>
+    </header>
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="AboutMe.html">AboutMe</a>
+        <a href ="mainpage.html">Mainpage</a>
+        <a href="laptop.html">Laptop</a>
+        <a href="PCParts.html">PCParts</a>
+        <div class="dropdown">
+            <button class="dropbtn">Desktop
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="IntelCpu.html">Intel</a>
+                <a href="AmdCpu.html">AMD</a>
+                <a href="Motherboard.html">MotherBoards</a>
+                <a href="graphicscard.html">GPU</a>
+                <a href="PC Case and Cooling.html">PC Case & Cooling</a>
+                <a href="Ram.html">Ram</a>
+                <a href="Powersuuply.html">Powersupply</a>
+                <a href ="Storage.html">Storage</a>
+            </div>
+        </div>
+        <div class="dropdown">
+            <button class="dropbtn">Openbve
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="Route.html">Route</a>
+                <a href="Trains.html">Trains</a>
+            </div>
+        </div>
+        <button id="theme-toggle" style="margin-left: auto; cursor: pointer;">Dark Mode</button>
+    </nav>
+    <section>
+            <div class="banner-container">
+            <img src="image/sbs6314g-banner.jpg" alt="sbs6314g-banner" class="sbs6314g-banner">
+            <h1 style="color: yellowgreen;">Welcome to SBS6314G Production Website able to learn some information on Tech </h1>
+            <p>You will learn a lot of infromation from my Website</p>  
+
+            <h2>Laptop Inventory</h2>
+         <div class="controls-container">
+        <input type="text" id="laptopSearchInput" class="search-bar" placeholder="Search By Brand,Model, or Specs...">
+
+            <select id="sort-select" class="sort-dropdown">
+                    <option value="default"> Default Order</option>
+                    <option value="col1-asc">Brand / Type (A to Z)</option>
+                    <option value="col1-desc">Brand / Type (Z to A)</option>
+                    <option value="col-asc">Model / Spec (A to Z)</option>
+                    <option value="col1-desc"> Model /Spec (Z to A)</option>
+            </select>
+
+        <div class="filter-buttons">
+                <button class="filter-btn main-btn" data-category="all">Show All</button>
+                <button class="filter-btn main-btn" data-category="Asus">Asus</button>
+                <button class="filter-btn main-btn" data-category="Acer">Acer</button>
+                <button class="filter-btn main-btn" data-category="Lenovo">Lenovo</button>
+                <button class="filter-btn main-btn" data-category="Hp">Hp</button>
+        </div>
+    </div>
+        <table border="1" style="border-collapse: collapse; margin: 0 auto; min-width: 800px;">
+            <caption>Laptop Table Guide</caption>
+            <thead>
+                <tr>
+                    <th>Laptop Brand</th>
+                    <th>Laptop Model</th>
+                    <th>Laptop Specs</th>
+                    <th>Price</th>
+                    <th>Links</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr data-category="hp">
+                    <th>HP Laptop</th>
+                    <th>OmniBook Ultra Flip 14 Inch Laptop 14-fh0016TU, Gray</th>
+                    <th>Intel Core Ultra 7 processor with 47 TOPS NPU | Windows 11 Home | 14 diagonal 2.8K OLED touch Display | Intel Arc Graphics 32GB LPDDR5x Ram | 1TB SSD Hard Drive</th>
+                    <th>$2,549.00 (installment from $849.67*)</th>
+                    <th><a href="https://www.hp.com/sg-en/shop/hp-omnibook-ultra-flip-laptop-14-fh0016tu-b0qm7pa.html?facetref=e54d40c3a0dc70d6" target="_blank">Visit HP Website More infromation</a></th>
+                </tr>
+                <tr data-category="Acer">
+                    <th>Acer laptop</th>
+                    <th>Aspire Go 14 AG14-l71M-52Q8(STEEL GRAY)</th>
+                    <th>Intel Core Ultra 5 processor 125H (Up to 4.5GHz) | 16GB LPDDR5X RAM | 512GB PCle SSD | Intel Arc Graphics | integrated WIFI 6 & Bluetooth®5.2 | 14 WUXGA (1920 X 1200) IPS | Windows 11 Home | 1.5KG | 2 Years Carry in-Local Singapore Warranty</th>
+                    <th>$1.099.00</th>
+                    <th><a href="https://store.acer.com/en-sg/ag14-i71m-52q8" target="_blank">Visit Acer Website More infromation</a></th>
+                </tr>
+                <tr data-category="Acer">
+                    <th>Acer Laptop</th>
+                    <th>Swift Air 14 SFA14-71M-51D5 Laptop</th>
+                    <th>Intel Ultra 5 125H(14 Cores, up to 4.5GHz) | Built in NPU | 16GB LPDDR5 & 512GB PCle Gen4 SSD | 14" WUXGA (1920 x 1200) OLED Display | Intel Arc Graphics | integrated WIFI 6, Bluetooth® FHD Webcam
+                    <th>SGD 1,599.00</th>
+                    <th><a href="https://store.acer.com/en-sg/laptops" target="_blank">Visit Acer Laptop Website for more infromation</a></th>
+                </tr>
+                <tr data-category="Asus">
+                    <th>Asus laptop</th>
+                    <th>Zenbook 14 (UX3480, Snagdragon); Copliot + PC UX3480QA-SF004W</th>
+                    <th>Snapdragon® X X1 26 100 Processor | 16GB Ram | 512GB M.2 NVMe™ PCle 4.0 SSD | 14" FHD OLED (1920 X 1200) 16:10 Sleeve | Qualcomm® Adreno™ GPU | Windows 11 Home | Arctic Blue</th>
+                    <th>$2,199</th>
+                    <th><a href="https://www.asus.com/sg/laptops/for-home/zenbook/asus-zenbook-14-ux3480-qualcomm/" target="_blank">Visit Asus Website for more Infromation</a></th>
+                </tr>
+               <tr data-category="Asus">
+                    <th>Asus Laptop</th>
+                    <th>TUF Gaming F16(2025) FX607VU-RL461W</th>
+                    <th>Intel® Core™ 5 210H Processor | 16GB | NVIDIA® Gefore RTX 4050 | 512G PCle® 4.0 NVMe M.2 SSD | McAfee 1Yr (Pre-installed) + TUF Gaming backpack | Mecha Gray</th>
+                    <th>$2,299</th>
+                    <th><a href="https://www.asus.com/sg/laptops/for-gaming/tuf-gaming/asus-tuf-gaming-f16-2024/" target="_blank">Visit the Asus Website for more information</a></th>
+                </tr>
+                 <tr data-category="Asus">
+                    <th>Asus VivoBook</th>
+                    <th>X1607CA-MB008W (Quiet Blue)</th>
+                    <th>Intel Core Ultra 2 225H | Windows 11 Home |*Pre-installed McAfee Anti Virus + backpack</th>
+                    <th>$1,799</th>
+                    <th><a href="https://sg.store.asus.com/asus-vivobook-16-x1607ca-mb008w-laptop.html" target="_blank">Visit Asus Laptp Store</a></th>
+                </tr>
+                 <tr data-category="Asus">
+                    <th>Asus VivoBook</th>
+                    <th>X1607CA-MB016W (Quiet Blue)</th>
+                    <th>Intel Core Ultra  5 325 Processor| Windows 11 Home |*Pre-installed McAfee Anti Virus + backpack</th>
+                    <th>$1,899($1,499.00)</th>
+                    <th><a href="https://sg.store.asus.com/asus-vivobook-16-x1607aa-mb016w-laptop.html" target="_blank">Visit Asus Store</a></th>
+                </tr>
+                <tr data-category="Asus">
+                    <th>Asus VivoBook</th>
+                    <th>X1607CA-MB009W (Quiet Blue)</th>
+                    <th>Intel Core Ultra 7 225H Processor | Windows 11 Home |*Pre-installed McAfee Anti Virus + backpack</th>
+                    <th>$1,999 (S$1,649.00)</th>
+                    <th><a href="https://sg.store.asus.com/asus-vivobook-16-x1607ca-mb009w-laptop.html" target="_blank">Visit Asus Store</a></th>
+                </tr>
+                <tr data-category="Lenovo">
+                    <th>Lenovo Laptop</th>
+                    <th>ThinkPad T14 Gen 6</th>
+                    <th>Intel Core Ultra 5 225U Processor (E-Cores up to 3.80Ghz P-cores up to 4.80Ghz) | 16GB DDR5-5600MT/s (SODIMM) | 512GB SSD M.2 2280 PCIe Ge4 Performance TLC Opal | integrated Intel Graphics | Windows 11 Pro 64bit</th>
+                    <th>SG$2,337.39 (49% OFF)</th>
+                     <th><a href = "https://www.lenovo.com/sg/en/p/laptops/thinkpad/thinkpadt/thinkpad-t14-gen-6-14-inch-intel/21qc00acsg" target="_blank">Visit Lenovo Website for more infromation</a></th>
+                </tr>
+                <tr data-category="Acer">
+                    <th>Acer Laptop</th>
+                </tr>
+            </tbody>
+        </table>
+        <br>
+        <table border="1" style="border-collapse: collapse; margin: 0 auto; min-width: 800px;">
+            <caption>Laptop CPUs Meaning</caption>
+        <thead>
+                <th>Category/Brand</th>
+                <th>Suffix</th>
+                <th>Meaning & Peferomace Impact</th>
+        </thead>
+        <tbody>
+            <tr>
+                <th>Laptop CPUs</th>
+                <th>HX</th>
+                <th>Extreme peformance; desktop-class power packed into a laptop form factor</th>                
+            </tr>
+            <tr>
+                <td>Laptop CPUs</td>
+                <td>U</td>
+                <td>Ultra Low power; optimized for thin laptops and maximum battery life.</td>
+            </tr>
+        </tbody>
+        </table>
+    </section>
+    <footer>
+        <div class = "center">
+    <footer class="site-footer">
+        <h3>SBS6314G Productions</h3>
+        <p>Technology •Computer • Openbve</p>
+        <a href="https://www.youtube.com/@SBS6314G" target="_blank">Visit SBS6314G Youtube Channel</a>
+        </div>
+    </footer>
+</body>
+</html>

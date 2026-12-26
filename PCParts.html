@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC Parts</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/main.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="center">
+            <img src="./image/sbs6314g-logo.jpg" alt="sbs6314g-logo" class="site-logo">
+        </div>
+    </header>
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="AboutMe.html">AboutMe</a>
+        <a href="mainpage.html">Mainpage</a>
+        <a href="PCParts.html">PCParts</a>
+        <a href="laptop.html">Laptop</a>
+        <a href="roblox.html">Roblox</a>
+        <div class="dropdown">
+            <button class="dropbtn">Desktop
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="IntelCpu.html">Intel</a>
+                <a href="AmdCpu.html">AMD</a>
+                <a href="graphicscard.html">GPU</a>
+                <a href="PC Case and Cooling.html">PC Case & Cooling</a>
+                <a href="Ram.html">Ram</a>
+                <a href="Powersupply.html">PowerSupply</a>
+            </div>
+        </div>
+        <div class="dropdown">
+            <button class="dropbtn">Openbve
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="Route.html">Route</a>
+                <a href="Trains.html">Trains</a>
+            </div>
+        </div>
+        <button id="theme-toggle" style="margin-left: auto; cursor: pointer;">Dark Mode</button>
+    </nav>
+    <section>
+        <div class="banner-container">
+            <img src="image/sbs6314g-banner.jpg" alt="sbs6314g-banner" class="sbs6314g-banner">
+            <h1 style="color: yellowgreen;">Welcome to SBS6314G Production Website</h1>
+            <p>You will learn a lot of information from my Website</p>
+
+            <div class="controls-container">
+                <input type="text" id="PCpartsSearch" class="search-bar"
+                    placeholder="Type to search hardware (e.g. CPU,RAM etc)...">
+
+                <select id="sort-select">
+                    <option value="default"> Sort by: Default Order</option>
+                    <option value="col0-asc">Brand / Type (A to Z)</option>
+                    <option value="col0-desc">Brand / Type (Z to A)</option>
+                    <option value="col1-asc">Model / Spec (A to Z)</option>
+                    <option value="col1-desc"> Model /Spec (Z to A)</option>
+                </select>
+
+                <div class="filter-buttons sort-buttons" style="margin-bottom: 20px;">
+                    <button class="filter-btn sort-btn active" data-sort="default">Default Order</button>
+                    <button class="filter-btn sort-btn" data-col="0">Sort: Brand / Type</button>
+                    <button class="filter-btn sort-btn" data-col="1">Sort: Model / Spec</button>
+                    <button class="filter-btn sort-btn" data-col="2">Sort: Detail / Speed</button>
+                </div>
+
+                <div class="filter-buttons main-filters" style="margin-bottom: 20px;">
+                    <button class="filter-btn main-btn active" data-category="all">Show all</button>
+                    <button class="filter-btn main-btn" data-category="cpu">CPU</button>
+                    <button class="filter-btn main-btn" data-category="motherboard">Motherboard</button>
+                    <button class="filter-btn main-btn" data-category="ram">RAM</button>
+                    <button class="filter-btn main-btn" data-category="storage">Storage</button>
+                    <button class="filter-btn main-btn" data-category="gpu">GPU</button>
+                    <button class="filter-btn main-btn" data-category="case-cooling">PC Case & Coolings</button>
+                    <button class="filter-btn main-btn" data-category="psu">PowerSupply</button>
+                    <button class="filter-btn main-btn" data-category="faq">FAQ</button>
+                    <button class="filter-btn main-btn" data-category="pcparts">PC Parts</button>
+                </div>
+
+                <div id="sub-filters" class="filter-buttons sub-filters" style="margin-bottom: 20px;display: none;">
+                </div>
+            </div>
+            <table class="hardware-table" data-category="cpu" border="1"
+                style="border-collapse: collapse; margin: 0 auto; min-width: 800px;">
+                <caption>CPU Parts Guide</caption>
+                <thead>
+                    <tr>
+                        <th>CPU Brands</th>
+                        <th>CPU Models</th>
+                        <th>Core and Thread</th>
+                        <th>Letter Behind CPU Model</th>
+                        <th>Links</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th>Intel CPUs</th>
+                        <th>Intel Core i5-11400F</th>
+                        <th>6 Cores & 12 Thread</th>
+                        <th>F (Requires discrete Graphics): Means the chip lacks integrated graphic</th>
+                        <th><a href="./IntelCpu.html">Intel CPU</a></th>
+                    </tr>
+                    <tr>
+                        <th>Intel CPUs</th>
+                        <th>Intel Core Ultra 5 245K</th>
+                        <th>14 Cores total (6 Performance-core up to 5.2Ghz + 8 Efficent-core up to 4.6GHz), with 14
+                            threads (no Hyper-threading)</th>
+                        <th>K(Unlocked): Indicates the CPU is unlocked for overclocking, meaning you can manually push
+                            it to higher speeds if you have a capacble motheboard and cooler</th>
+                        <th><a href="./IntelCpu.html">Intel CPU</a></th>
+                    </tr>
+                    <tr>
+                        <th>Intel CPUs</th>
+                        <th>Intel Core i9-14900KS</th>
+                        <th>24 Cores total (8 Performance-core and 16 Efficent-core)</th>
+                        <th>KS(Unlocked Special Edition): Factory-binned version of a K-series processor that pushes
+                            clock speeds even higher out of the box (up to 6.2GHz on thee i9-14900KS), requiring
+                            high-end cooling.</th>
+                        <th><a href="./IntelCpu.html">Intel CPU</a></th>
+                    </tr>
+                    <tr>
+                        <th>AMD CPU</th>
+                        <th>AMD Ryzen 5 5700X</th>
+                        <th>8 Cores/ 16 Thread</th>
+                        <th>X(High Performance): Features higher clock speeds out of the box and aggressive automatic
+                            boosting compared to non-X models</th>
+                        <th><a href="./AmdCpu.html">AMD CPU</a></th>
+                    </tr>
+                    <tr>
+                        <th>AMD CPU</th>
+                        <th>AMD Ryzen 7 7800X3D</th>
+                        <th>8 Cores / 16 threads</th>
+                        <th>X3D (3D V-Cache): Features AMD's specialized 3D stacked cache Memory, making these chips
+                            highly coveted as top-tier option for PC gaming</th>
+                        <td><a href="./AmdCpu.html" target="_blank">AMD COU</a></td>
+                    </tr>
+                </tbody>
+            </table>
+            <br>
+            <table class="hardware-table" data-category="motherboard" border="1"
+                style="border-collapse: collapse; margin: 0 auto; min-width: 800px;">
+                <caption>MotherBoard Form Factors Guide</caption>
+                <thead>
+                    <tr>
+                        <th>Brands</th>
+                        <th>Motherboard Models</th>
+                        <th>Platform & Socket</th>
+                        <th>Form Factor</th>
+                        <th>Key Features</th>
+                        <th>Links</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>ASUS</td>
+                        <td>ROG Crosshair X870E Hero</td>
+                        <td>AMD (Socket AM5)</td>
+                        <td>ATX</td>
+                        <td>flagship gaming board with PCIe 5.0, Wi-Fi 7, USB4, and heavy VRM cooling</td>
+                        <td><a href="./Motherboard.html" class="btn-primary">MotherBoard</a></td>
+                    </tr>
+                    <tr>
+                        <td>MSI</td>
+                        <td>MAG Z890 Tomahawk Wi-Fi</td>
+                        <td>Intel (Socket LGA 1851)</td>
+                        <td>ATX</td>
+                        <td>Strong mid-to-high-end value for Core Ultra CPUs with 4 M.2 slots and WI-FI,7</td>
+                        <td><a href="./Motherboard.html" class="btn-primary">MotherBoard</a></td>
+                    </tr>
+                    <tr>
+                        <td>Gigabyte</td>
+                        <td>B650M AORUS Elite AX</td>
+                        <td>AMD (Socket AM5)</td>
+                        <td>Mirco-ATX</td>
+                        <td>Compact Mid-Range board with DDR5 support, built-in WI-FI 6E, and soild thermal armor</td>
+                        <td><a href="./Motherboard.html" class="btn-primary">MotherBoard</a></td>
+                    </tr>
+                    <tr>
+                        <td>ASROCK</td>
+                        <td>Z790M - ITX WI-FI</td>
+                        <td>Intel (Socket LGA 1700)</td>
+                        <td>Mini-ITX</td>
+                        <td>Ultra-compact Small Form Factor (SFF) board with dual M.2 slots and DDR5 support</td>
+                        <td><a href="./Motherboard.html" class="btn-primary">MotherBoard</a></td>
+                    </tr>
+                    <tr>
+                        <th>MSI</th>
+                        <th>MEG Z790 Godlike Max</th>
+                        <th>Intel (Socket LGA 1700)</th>
+                        <th>E-ATX</th>
+                        <th>Enthusiast flagship board with extreme overclocking power delivery 7 M.2 Slots, and M-Vision
+                            dashboards</th>
+                        <td><a href="./Motherboard.html" class="btn-primary">MotherBoard</a></td>
+                    </tr>
+                    <tr>
+                        <th>ASUS</th>
+                        <th>ROG Strix B650E-I Gaming WI-FI</th>
+                        <th>AMD (Socket AM5)</th>
+                        <th>Mini-ITX</th>
+                        <th>High-end compact Ryzen board with PCIe 5.0 GPU and M.2 support from SFF gaming builds</th>
+                        <td><a href="./Motherboard.html" class="btn-primary">MotherBoard</a></td>
+                    </tr>
+                    <tr>
+                        <td>MSI</td>
+                        <td>MAG B860M Mortar Wifi</td>
+                        <td>Intel (Socket LGA 1851)</td>
+                        <td>Micro-ATX</td>
+                        <td>Compact Core Ultra board with Thunderbolt 4, 5G LAN , Wi-fi 7 , PCIe 5.0 Slot</td>
+                        <td><a href="./Motherboard.html" class="btn-primary">MotherBoard</a></td>
+                    </tr>
+                    <tr>
+                        <td>ASUS</td>
+                        <td>TUF Gaming B850-Plus Wifi</td>
+                        <td>AMD (Socket AM5)</td>
+                        <td>Micro-ATX</td>
+                        <td>Durable compact Ryzen Board with PCIe 5.0 x16, 3 M.2 slot and 2.5Gb Ethernet</td>
+                        <td><a href="./Motherboard.html" class="btn-primary">MotherBoard</a></td>
+                    </tr>
+                </tbody>
+            </table>
+            <br>
+            <table class="hardware-table" data-category="ram" border="1"
+                style="border-collapse: collapse; margin: 0 auto; min-width: 800px;">
+                <caption>RAM</caption>
+                <thead>
+                    <tr>
+                        <th>Generation</th>
+                        <th>Form factor</th>
+                        <th>Typical Speed</th>
+                        <th>Pin Count</th>
+                        <th>Best Use Cases</th>
+                        <th>Links</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th>DDR5</th>
+                        <th>DIMM (Desktop)</th>
+                        <th>4800-6400+ MHz</th>
+                        <th>288-pin</th>
+                        <th>Modern Gaming, 4K editing heavy workloads</th>
+                        <th><a href="./Ram.html" target="_blank">RAM</a></th>
+                    </tr>
+                    <tr>
+                        <th>DDR4</th>
+                        <th>DIMM (Desktop)</th>
+                        <th>2133 - 3200MHz</th>
+                        <th>288-pin</th>
+                        <th>Everyday tasks, Standard gaming, budget Build</th>
+                        <th><a href="./Ram.html" target="_blank">RAM</a></th>
+                    </tr>
+                    <tr>
+                        <th>DDR3</th>
+                        <th>DIMM (Desktop)</th>
+                        <th>800-2133MHz</th>
+                        <th>240-pin</th>
+                        <th>Older Legacy desktop system</th>
+                        <th><a href="./Ram.html" target="_blank">RAM</a></th>
+                    </tr>
+                </tbody>
+                </thead>
+            </table>
+            <br>
+            <table class="hardware-table" data-category="storage" border="2"
+                style="border-collapse: collapse; margin: 0 auto; min-width: 800px;">
+                <caption>Storage Device</caption>
+                <thead>
+                    <tr>
+                        <th>Storage Type</th>
+                        <th>Form Factor / Interface</th>
+                        <th>Typical Read/Write Speed</th>
+                        <th>Capacity Range</th>
+                        <th>Best Use Cases</th>
+                        <th>Links</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th>NVMe SSD (Soild State Drive)</th>
+                        <th>M.2 PCle (Gen3 / Gen 4 / Gen 5)</th>
+                        <td>3,500 - 14,000+ MB/s</td>
+                        <td>250GB to 8TB</td>
+                        <td>Operating System (Windows), modern gaming and 4K or 8K Video editing</td>
+                        <td><a href="./Storage.html" target="_blank">Storage</a></td>
+                    </tr>
+                    <tr>
+                        <td>SATA SSD (Soild State Drive)</td>
+                        <td>2.5-inch (SATA III)</td>
+                        <td>500-500MB/s</td>
+                        <td>120GB- 1TB</td>
+                        <td>Upgarding older PCs/laptop, secondary game storage</td>
+                        <td><a href="./Storage.html" target="_blank">Storage information</a></td>
+                    </tr>
+                    <tr>
+                        <td>HDD - Hard Disk Drive</td>
+                        <td>3.5 Inch (Desktop) / 2.5 Inch(Laptop)</td>
+                        <td>80 - 160 MB/s</td>
+                        <td>500GB to 20TB+</td>
+                        <td>Mass File Storage, backup , movies , photo</td>
+                        <td><a href="./Storage.html" target="_blank">Storage</a></td>
+                    </tr>
+                </tbody>
+            </table>
+            <br>
+            <table class="hardware-table" data-category="gpu" border="3"
+                style="border-collapse: collapse; margin: 0 auto; min-width: 800px;">
+                <caption>Graphics Card</caption>
+                <thead>
+                    <tr>
+                        <th>Brand</th>
+                        <th>Series &amp; Architecture</th>
+                        <th>Model</th>
+                        <th>VRAM</th>
+                        <th>Best Use Cases</th>
+                        <th>Links</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Nvidia</td>
+                        <td>Gefore RTX 50 Series (Blackwell)</td>
+                        <td>Gefore RTX 5090</td>
+                        <td>32GB GDDR7</td>
+                        <td>Enthusiast 4K/8K gaming, heavy 3D rendering and local AI workloads</td>
+                        <td><a href="./graphicscard.html">GPU</a></td>
+                    </tr>
+                    <tr>
+                        <td>Nvidia</td>
+                        <td>Gefore RTX 50 Series (Blackwell)</td>
+                        <td>Gefore RTX 5080</td>
+                        <td>16GB GDDR7</td>
+                        <td>High-refresh 4K gaming, ray tracing and professional video editing</td>
+                        <td><a href="./graphicscard.html">GPU</a></td>
+                    </tr>
+                    <tr>
+                        <td>Nvidia</td>
+                        <td>Gefore RTX 50 Series (Blackwell)</td>
+                        <td>Gefore RTX 5070 Ti</td>
+                        <td>12GB GDDR7</td>
+                        <td>4K gaming with DLSS and demanding creative applications</td>
+                        <td><a href="./graphicscard.html">GPU</a></td>
+                    </tr>
+                    <tr>
+                        <td>Nvidia</td>
+                        <td>Gefore RTX 50 Series (Blackwell)</td>
+                        <td>Gefore RTX 5060 Ti</td>
+                        <td>8GB/ 16GB GDDR7</td>
+                        <td>1440p gaming and entry-level content creative(16GB preferred for AI/editing</td>
+                        <td><a href="./graphicscard.html">GPU</a></td>
+                    </tr>
+                    <tr>
+                        <td>Nvidia</td>
+                        <td>Gefore RTX 50 Series (Blackwell)</td>
+                        <td>Gefore RTX 5060</td>
+                        <td>8GB GDDR7</td>
+                        <td>High-refresh 1080p competitive and AAA gaming</td>
+                        <td><a href="./graphicscard.html">GPU</a></td>
+                    </tr>
+                    <tr>
+                        <td>Nvidia</td>
+                        <td>Gefore RTX 50 Series (Blackwell)</td>
+                        <td>Gefore RTX 5050</td>
+                        <td>8GB GDRR6</td>
+                        <td>Budget 1080p gaming and everyday mulitmedia tasks</td>
+                        <td><a href="./graphicscard.html">GPU</a></td>
+                    </tr>
+
+                    <!-- AMD GPU-->
+                    <tr>
+                        <td>AMD</td>
+                        <td>Radeon RX 9000 Series (RDNA 4)</td>
+                        <td>Radeon RX 9070 XT</td>
+                        <td>16GB GDDR6</td>
+                        <td>4K gaming with FSR 4, high-refresh 1440p, and GPU-accelerated video editing</td>
+                        <td><a href="./graphicscard.html">GPU</a></td>
+                    </tr>
+
+                    <!-- Intel GPU-->
+                    <td>Intel</td>
+                    <td>Arc B-Series (Xe2 / Battleimage)</td>
+                    <td>Arc B580</td>
+                    <td>12GB GDDR6 (192-bit, 456 GB/s)</td>
+                    <td>Budget 1440p gaming with XeSS , high refresh rate 1080p, and AV1 video encoding</td>
+                    <td><a href="./graphicscard.html">GPU</a></td>
+                </tbody>
+            </table>
+            <br>
+            <table class="hardware-table" data-category="case-cooling" border="3"
+                style="border-collapse: collapse; margin: 0 auto; min-width: 800px;">
+                <caption>PC Case and Cooling</caption>
+                <thead>
+                    <tr>
+                        <th>Brand / Category</th>
+                        <th>Model / Type</th>
+                        <th>Form Factor / Radiator Size</th>
+                        <th>Key Features & Cooling support</th>
+                        <th>Links</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Lian Li (PC Case)</td>
+                        <td>O11 Dynamic EVOs</td>
+                        <td>Mid Tower ATX (Up to 3x 360mm)</td>
+                        <td>Dual-chamber layout, reversible chassie, tempered glass panels</td>
+                        <td><a href="./PC Case and Cooling.html" target="_blank">PC Case & Cooling</a></td>
+                    </tr>
+                    <tr>
+                        <td>Corsair (PC Case)</td>
+                        <td>4000D Airflow</td>
+                        <td>Mid Tower ATX (up to 360mm)</td>
+                        <td>High-airflow slotted front panel, clean</td>
+                        <td><a href="./PC Case and Cooling.html" target="_blank">PC Case & Cooling</a></td>
+                    </tr>
+                    <tr>
+                        <td>ARCTIC (Liquid Cooler)</td>
+                        <td>Liquid Freezer III 360</td>
+                        <td>360mm Liquid Cooler</td>
+                        <td>38mm thick Radiator, integrated VRM fan , ideal for high-wattage CPUs</td>
+                        <td><a href="./PC Case and Cooling.html" target="_blank">PC Case & Cooling</a></td>
+                    </tr>
+                    <tr>
+                        <td>Corsair (Liquid Cooler)</td>
+                        <td>iCUE H150i ELite LCD XT</td>
+                        <td>360mm AIO Liquid Cooler</td>
+                        <td>Customizable IPS LCD Pump Screen, AF120 RGB ELite PWM fans</td>
+                        <td><a href="./PC Case and Cooling.html" target="_blank">PC Case & Cooling</a></td>
+                    </tr>
+                    <tr>
+                        <td>Noctua (Air Cooler)</td>
+                        <td>NH-D15 G2</td>
+                        <td>Dual Tower Air Cooler(168mm)</td>
+                        <td>8 Heatpipe, dual 140mm fans, ultra-quiet flagship air cooling</td>
+                        <td><a href="./PC Case and Cooling.html" target="_blank">PC Case & Cooling</a></td>
+                    </tr>
+                    <tr>
+                        <td>NZXT</td>
+                        <td>H3 Flow</td>
+                        <td>Mirco-ATX Mini Tower</td>
+                        <td>Fine mesh airflow, support rear-connector boards &amp; 280mm front radiator</td>
+                        <td><a href="./PC Case and Cooling.html" target="_blank">PC Case &amp; cooling</a></td>
+                    </tr>
+                    <tr>
+                        <td>Fractal Design (SFF)</td>
+                        <td>Fractcal Terra (Adjustable Spine)</td>
+                        <td>Mini-ITX (10.4L) / Air Cooling only (1x 120mm bottom fan)</td>
+                        <td>Sliable central wall balance GPU width and CPU Cooler height; anodized aluminum with soild
+                            walnut fronts; includes PCIe 4.0 riser cable</td>
+                       <td><a href="PC Case and Cooling.html">PC Case and Cooling</a></td>
+                    </tr>
+                    <tr>
+                        <td>Lian Li / DAN Cases (SFF)</td>
+                        <td>Lian Li A4-H20 (Sandwich Layout)</td>
+                        <td>Mini-ITX (11L) / Up to 240mm AIO Radiator</td>
+                        <td>Support 240mm AIO liquid coolers and triple-slot GPUs up to 322mm; max CPU Cooler height is
+                            55cm; include PCIe 4.0 riser cable</td>
+                       <td><a href="PC Case and Cooling.html">PC Case and Cooling</a></td>
+                    </tr>
+                    <tr>
+                        <td>PC Case</td>
+                        <td>CORSAIR Frame 4000D RS</td>
+                        <td>Mid-Tower (ATX / Mirco-ATX)</td>
+                        <td>Max GPU: 430mm | Max Rad; 360mm</td>
+                       <td><a href="PC Case and Cooling.html">PC Case and Cooling</a></td>
+                    </tr>
+                    <tr>
+                        <td>PC Case</td>
+                        <td>NZXT H3 Flow</td>
+                        <td>Mini-Tower (Micro-ATX)</td>
+                        <td>Max GPU: 377mm | Max Rad: 280mm | Cooler: 170mm</td>
+                        <td><a href="PC Case and Cooling.html">PC Case and Cooling</a></td>
+                    </tr>
+                    <tr>
+                        <td>PC Case</td>
+                        <td>Lian Li A3-mATX</td>
+                        <td>Compact Tower (Micro-ATX)</td>
+                        <td>Max GPU : 415MM | Max Red: 360mm | Cooler: 165mm</td>
+                        <td><a href="PC Case and Cooling.html" class="btn-primary">PC Case & Cooling</a></td>
+                    </tr>
+                </tbody>
+            </table>
+            <br>
+            <table class="hardware-table" data-category="psu" border="3"
+                style="border-collapse: collapse; margin: 0 auto; min-width: 800px;">
+                <caption>Power Supply</caption>
+                <thead>
+                    <tr>
+                        <th>Brand</th>
+                        <th>Model Name</th>
+                        <th>Total Wattage</th>
+                        <th>Efficiency Rating</th>
+                        <th>ATX Standard</th>
+                        <th>Modularity Type</th>
+                        <th>Warranty Length</th>
+                        <th>Link</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th>Seasonic</th>
+                        <th>Focus GX-1000 ATX 3.1</th>
+                        <th>1000W</th>
+                        <th>80 Plus Gold</th>
+                        <th>ATX 3.1 / PCle 5.1</th>
+                        <th>Fully Modular</th>
+                        <th>10 Years</th>
+                        <th><a href="./Powersupply.html" class="btn-primary">Explore Power Supply</a></th>
+                    </tr>
+                    <tr>
+                        <th>Corsair</th>
+                        <th>RM1000X Shift</th>
+                        <th>1000W</th>
+                        <th>80 Plus Gold</th>
+                        <th>ATX 3.1 / PCle 5.1</th>
+                        <th>Fully Modular (Side Interface)</th>
+                        <th>10 Years</th>
+                        <th><a href="./Powersupply.html" class="btn-primary">Explore Power Supply</a></th>
+                    </tr>
+                    <tr>
+                        <th>be quiet!</th>
+                        <th>Dark Power 13</th>
+                        <th>1000W</th>
+                        <th>80 Plus Titanium</th>
+                        <th>ATX 3.1 / PCle 5.0</th>
+                        <th>Fully Modular</th>
+                        <th>10 Years</th>
+                        <th><a href="./Powersupply.html" class="btn-primary">Explore Power Supply</a></th>
+                    </tr>
+                    <tr>
+                        <th>MSI</th>
+                        <th>MAG A1000GL</th>
+                        <th>1000W</th>
+                        <th>80 Plus Titanium</th>
+                        <th>ATX 3.1 / PCle 5.0</th>
+                        <th>Fully Modular</th>
+                        <th>7 Years</th>
+                        <th><a href="./Powersupply.html" class="btn-primary">Explore Power Supply</a></th>
+                    </tr>
+                    <tr>
+                        <th>MSI</th>
+                        <th>MAG A750GL PCIE5</th>
+                        <th>750W</th>
+                        <th>80+ Gold</th>
+                        <th>ATX 3.1</th>
+                        <th>Fully Modular</th>
+                        <th>7 Years</th>
+                        <th><a href="./Powersupply.html" class="btn-primary">Explore Power Supply</a></th>
+                    </tr>
+                    <tr>
+                        <th>Cooler Master</th>
+                        <th>V SFX Gold 850 ATX 3.1</th>
+                        <th>850W</th>
+                        <th>80+ Gold</th>
+                        <th>ATX 3.1 / PCIe 5.1</th>
+                        <th>Fully Modular</th>
+                        <th>10 Years</th>
+                        <th><a href="./Powersupply.html" class="btn-primary">Explore Power Supply</a></th>
+                    </tr>
+                </tbody>
+            </table>
+<br>
+            <table class="hardware-table" data-category="faq"border="3" style="border-collapse: collapse; margin: 0 auto; min-width: 800px;">
+                <caption>Essential PC Components &amp; Hardward Guide</caption>
+                <thead>
+                    <tr>
+                        <th>Topic</th>
+                        <th>Questions</th>
+                        <th>Answer &amp; Recommended Guide</th>
+                    </tr>
+                </thead>
+            <tbody>
+                <tr>
+                    <td><strong>1.Essential Parts</strong></td>
+                    <td>What Components do i need to build a complete desktop PC?</td>
+                    <td>You need 7 Cores parts: <strong>CPU</strong>, <strong>MotherBoard</strong>, <strong>Ram</strong>, <strong>Storage(SSD or NVMe)</strong>, <strong>Graphics Card (Unless your CPU has integrated graphics).</strong>, <strong>PC Case and Cooling</strong>, <strong>Power Supply</strong></td>
+                </tr>
+                <tr>
+                    <td>2. CPU &amp; MotherBoard</td>
+                    <td>How do I make sure my CPU and MotherBoard are comptiable?</td>
+                    <td>Match the CPU Socket and chipset for exmaple, AMD Ryzen 7000/9000 CPUs require an <strong>AM5</strong> x    while Intel Core Ultra CPUs <strong>LGA 1851</strong>
+                        <a href="./Motherboard.html">MotherBoard</a>  
+                        <a href="./IntelCpu.html">Intel cpu</a>
+                        <a href="AmdCpu.html">AMD CPU</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td><strong>3.Memory &amp; Storage</strong></td>
+                    <td>Should I Choose DDR4 or DDR5, and NVMe or SATA or HDD storage?</td>
+                    <td>Buy the exact DDR Ram generation supported by the motherboard
+                        <a href="./Ram.html" class="btn-primary">Explore Ram</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td><strong>4. Graphics &amp; Power</strong></td>
+                    <td>How Much wattage does my power supply need to power up my GPU</td>
+                    <td>Check your graphicscard's minimum require power 
+                        <a href="./graphicscard.html" class="btn-primary">Graphics Card Guide</a>
+                        add 150W-200W of headroom for your CPU and fans. See
+                        <a href="Powersupply.html">PowerSupply</a> for Efficent rating
+                    </td>
+                </tr>
+                <tr>
+                    <td><strong>5. Case and Cooling</strong></td>
+                    <td>Will all my parts physically fit inside my PC Case?</td>
+                    <td>Check that your case support motherboard's form factor (ATX, Micro-ATX, Mini-ITX), GPU and CPU Cooler Length and height
+                        <a href="./PC Case and Cooling.html" class="btn-primary">Explore PC Case and Cooling for CPU</a>
+                    </td>
+                </tr>
+            </tbody>
+        </table> 
+<br>
+     <table class="hardware-table" data-category="pcparts" border="3" style="border-collapse: collapse; margin: 0 auto; min-width: 800px;">
+        <caption>PC Parts overview</caption>
+        <thead>
+            <tr>
+                <th>Component</th>
+                <th>Common Name</th>
+                <th>What it Does (meaning)</th>
+                <th>Explore Model</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th><strong>CPU - Central Processing Unit</strong></th>
+                <th>Proccessor</th>
+                <th>The "brain" of the PC that excutes instructions and handle calculations</th>
+                <th>Different CPU Brands (Intel & AMD)
+                    <a href="./IntelCpu.html">Intel CPU</a>
+                    <a href="./AmdCpu.html">AMD CPU</a>
+                </th>
+            </tr>
+            <tr>
+                <th><strong>MotherBoard</strong></th>
+                <th>Mainboard to plug in different Component</th>
+                <th>The main circuit board that connects every Components so they can share power and data</th>
+                <th>Differnt MotherBoard (ATX to Mini-ITX)
+                    <a href="Motherboard.html">MotherBoard</a>
+                </th>
+            </tr>
+            <tr>
+                <th><strong>Ram</strong></th>
+                <th>Memory</th>
+                <th>Fast , short-term workspaces that hold data for apps currently open your screen.</th>
+                <th>Different RAM Kits from (DDR3 to DDR5 is newest)
+                    <a href="Ram.html" class="btn-primary">RAM</a>
+                </th>
+            </tr>
+            <tr>
+                <th><strong>Storage</strong></th>
+                <th>SSD & HDD - Solid State Drive & Hard Disk Drive</th>
+                <th>Long Term Storage that saves your Operating System , games , files and also your drivers for other core Operating System Tools (E.g File Explorer , System32 for it to run properly)</th>
+                <th>See different Type of Storage Device (From SATA SSD to HDD)</a>
+                 <a href="Storage.html" class="btn-primary">Explore Different Storage Device</a>
+                </th>
+            </tr> 
+            <tr>
+                <th><strong>PowerSupply</strong></th>
+                <th>Power Supply Unit (PSU)</th>
+                <th>Covert eletricty from wall outlet into safe, steady power for internal parts.</th>
+                <th>Differnt PowerSupply Wattage (PSU)
+                    <a href="Powersupply.html">PowerSupply</a>
+                </th>
+            </tr>
+            <tr>
+                <th><strong>PC Case and Cooling</strong></th>
+                <th>Chassic &amp; Fans/AIO</th>
+                <th>The Outer Fram that hold and protect your pc parts from water or dust and paired with a good airflow or AIO Cooler able to prevent overheating</th>
+                <th>Able to see which PC Case support which Motherboard Size
+                    <a href="PC Case and Cooling.html" class="btn-primary">Explore PC Case and Cooling System</a>
+                </th>
+            </tr>
+        </tbody>
+     </table>
+    </section>
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>SBS6314G Productions</h3>
+                <p>Technology &bull; Computer &bull; Openbve</p>
+                <a href="https://www.youtube.com/@SBS6314G" target="_blank">Explore My Youtube Channel</a>
+                <a href="https://discord.gg/ZShrbNmMc" target="_blank">Join my Discord Server</a>
+                <a href="https://discord.gg/pBkphhwxb" target="_blank">Join my Discord</a>
+            </div>
+
+            <div class="footer-col">
+                <h4>Main Pages</h4>
+                <ul class="footer links">
+                    <a href="index.html">Home</a>
+                    <a href="AboutMe.html">AboutMe</a>
+                    <a href="laptop.html">Laptop</a>
+                    <a href="mainpage.html">Mainpage</a>
+                    <a href="PCParts.html">PCParts</a>
+                </ul>
+            </div>
+            <br>
+            <div class="footer-col">
+                <ul class="footer-links">
+                    <h4>Hardware &amp; Openbve</h4>
+                    <a href="IntelCpu.html">Intel</a>
+                    <a href="AmdCpu.html">AMD</a>
+                    <a href="graphicscard.html">GPU</a>
+                    <a href="PC Case and Cooling.html">PC Case & Cooling</a>
+                    <a href="Ram.html">Ram</a>
+                    <a href="Powersupply.html">Powersupply</a>
+                    <a href="Storage.html">Storage</a>
+                    <a href="Route.html">Route</a>
+                    <a href="Trains.html">Trains</a>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SBS6314G Productions &bull; Polytechnic Web Project</p>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SBS6314G Website</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/main.js"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="center">
+            <img src="./image/sbs6314g-logo.jpg" alt="sbs6314g-logo" class="site-logo">
+        </div>
+    </header>
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="AboutMe.html">AboutMe</a>
+        <a href="mainpage.html">Mainpage</a>
+        <a href="PCParts.html">PCParts</a>
+        <a href="laptop.html">Laptop</a>
+        <div class="dropdown">
+            <button class="dropbtn">Desktop
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="IntelCpu.html">Intel</a>
+                <a href="AmdCpu.html">AMD</a>
+                <a href="graphicscard.html">GPU</a>
+                <a href="PC Case and Cooling.html">PC Case & Cooling</a>
+                <a href="Ram.html">Ram</a>
+                <a href="Powersupply.html">Powersupply</a>
+                <a href="Storage.html">Storage</a>
+            </div>
+        </div>
+        <div class="dropdown">
+            <button class="dropbtn">Openbve
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="Route.html">Route</a>
+                <a href="Trains.html">Trains</a>
+            </div>
+        </div>
+        <button id="theme-toggle" style="margin-left: auto; cursor: pointer;">Dark Mode</button>    
+    </nav>
+    <section>
+        <div class="banner-container">
+            <img src="image/sbs6314g-banner.jpg" alt="SBS6314g-banner" class="sbs6314g-banner">
+            <h1 style="color: yellowgreen;">Welcome to SBS6314G Production Website</h1>
+            <p>You will learn a lot of infromation from my Website</p>
+
+            <div class="controls-container">
+                <input type="text" id="Ram" class="search-bar" placeholder="Type to search hardware (e.g. CPU,RAM etc)...">
+
+                <div class="filter-buttons">
+                    <button class="filter-btn main-btn active" data-category="all">Show All</button>
+                    <button class="filter-btn main-btn" data-category="DDR5">DDR5 Ram</button>
+                    <button class="filter-btn main-btn" data-category="DDR4">DDR4 Ram</button>
+                    <button class="filter-btn main-btn" data-category="DDR3">DDR3 Ram</button>
+                </div>
+            </div>
+        </div>
+        <table border="2" style="border-collapse: collapse; margin: 0 auto; min-width: 800px;">
+            <caption>RAM</caption>
+            <thead>
+                <tr>
+                    <th>Generation</th>
+                    <th>Form factor</th>
+                    <th>Typical Speed</th>
+                    <th>Pins</th>
+                    <th>Best useCasess</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr data-category="DDR5">
+                    <th>DDR5</th>
+                    <th>DIMM (Desktop)</th>
+                    <th>4800-6400+ MHz</th>
+                    <th>288-pin</th>
+                    <th>Modern Gaming, 4K editing heavy workloads</th>
+                </tr>
+                <tr data-category="DDR4">
+                    <th>DDR4</th>
+                    <th>DIMM (Desktop)</th>
+                    <th>2133 - 3200MHz</th>
+                    <th>288-pin</th>
+                    <th>Everyday tasks, Standard gaming, budget Build</th>
+
+                </tr>
+                <tr data-category="DDR3">
+                    <th>DDR3</th>
+                    <th>DIMM (Desktop)</th>
+                    <th>800-2133MHz</th>
+                    <th>240-pin</th>
+                    <th>Older Legacy desktop system</th>
+                </tr>
+            </tbody>
+        </table>
+    </section><footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>SBS6314G Productions</h3>
+                <p>Technology &bull; Computer &bull; Openbve</p>
+                <a href="https://www.youtube.com/@SBS6314G" target="_blank">Explore My Youtube Channel</a>
+                <a href="https://discord.gg/ZShrbNmMc" target="_blank">Join my Discord Server</a>
+                <a href="https://discord.gg/pBkphhwxb" target="_blank">Join my Discord</a>
+            </div>
+
+            <div class="footer-col">
+                <h4>Main Pages</h4>
+                <ul class="footer links">
+                    <a href="index.html">Home</a>
+                    <a href="AboutMe.html">AboutMe</a>
+                    <a href="laptop.html">Laptop</a>
+                    <a href="mainpage.html">Mainpage</a>
+                    <a href="PCParts.html">PCParts</a>
+                </ul>
+            </div>
+            <br>
+            <div class="footer-col">
+                <ul class="footer-links">
+                    <h4>Hardware &amp; Openbve</h4>
+                    <a href="IntelCpu.html">Intel</a>
+                    <a href="AmdCpu.html">AMD</a>
+                    <a href="graphicscard.html">GPU</a>
+                    <a href="PC Case and Cooling.html">PC Case & Cooling</a>
+                    <a href="Ram.html">Ram</a>
+                    <a href="Powersupply.html">Powersupply</a>
+                    <a href="Storage.html">Storage</a>
+                    <a href="Route.html">Route</a>
+                    <a href="Trains.html">Trains</a>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SBS6314G Productions &bull; Polytechnic Web Project</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Storage Device</title>
+    <link rel="Stylesheet" href="./css/style.css">
+    <script src="./js/main.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="center">
+            <img src="./image/sbs6314g-logo.jpg" alt="sbs6314g-logo">
+        </div>
+    </header>
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="AboutMe.html">AboutMe</a>
+        <a href="mainpage.html">Mainpage</a>
+        <a href="PCParts.html">PCParts</a>
+        <a href="laptop.html">Laptop</a>
+        <div class="dropdown">
+            <button class="dropbtn">Desktop
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="IntelCpu.html">Intel</a>
+                <a href="AmdCpu.html">AMD</a>
+                <a href="graphicscard.html">GPU</a>
+                <a href="PC Case and Cooling.html">PC Case & Cooling</a>
+                <a href="Ram.html">Ram</a>
+                <a href="Powersupply.html">Power Supply</a>
+            </div>
+        </div>
+        <div class="dropdown">
+            <button class="dropbtn">Openbve
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="Route.html">Route</a>
+                <a href="Trains.html">Trains</a>
+            </div>
+        </div>
+         <button id="theme-toggle" style="margin-left: auto; cursor: pointer;">Dark Mode</button>
+    </nav>
+    <section>
+        <div class="banner-container">
+            <img src="./image/sbs6314g-banner.jpg" alt="sbs6314g-banner" class="sbs6314g-banner">
+            <h1 style="color: yellowgreen">Weclome to SBS6314G Prodution Tech Website</h1>
+            <p>You will learn a lot of information from my Website</p>
+        </div>
+          <div class="controls-container">
+            <input type="text" id="cpuSearch" class="search-bar" placeholder="Type to search hardware (e.g. RTX)...">
+
+            <select id="sort-select" class="sort-dropdown">
+                <option value="default"> Default Order</option>
+                <option value="col1-asc">Brand / Type (A to Z)</option>
+                <option value="col1-desc">Brand / Type (Z to A)</option>
+                <option value="col-asc">Model / Spec (A to Z)</option>
+                <option value="col1-desc"> Model /Spec (Z to A)</option>
+            </select>
+            
+            <div class="filter-buttons">
+                <button class="filter-btn main-btn active" data-category="all">Show All</button>
+                <button class="filter-btn main-btn" data-category="NVMe SSD">NVMe SSD</button>
+                <button class="filter-btn main-btn" data-category="SATA SSD">SATA SSD</button>
+                <button class="filter-btn main-btn" data-category="HDD">HDD</button>
+                <button class="filter-btn main-btn" data-category="faq">FAQ</button>
+            </div>
+        </div>
+        <table border="4" style="border-collapse: collapse; margin: 0 auto; min-width: 800px;">
+            <caption>Storage Device for PC </caption>
+            <thead>
+                <tr>
+                    <th>Category</th>
+                    <th>Storage Type</th>
+                    <th>Storage Capacity</th>
+                    <th>Performance</th>
+                    <th>Estimate Price</th>
+                    <th>Links</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr data-category="NVMe SSD">
+                    <th>NVMe SSD (Soild State Drive)</th>
+                    <th>M.2 PCle (Gen3 / Gen 4 / Gen 5)</th>
+                    <th>1TB to 16TB</th>
+                    <td>3,500 - 14,000+ MB/s</td>
+                    <td>$665.61 (2TB Storage by Samsung)</td>
+                    <td><a href="https://www.amazon.sg/Samsung-Biohazard-Performance-MZ-V9P2T0G-BHRSTK/dp/B0GKFLSHJH?th=1" target="_blank">Buy yout SSD</a></td>
+
+                </tr>
+                <tr data-category="SATA SSD">
+                    <td>SATA SSD (Soild State Drive)</td>
+                    <td>2.5-inch (SATA III)</td>
+                    <td>128GB to 1TB</td>
+                    <td>500-500MB/s</td>
+                    <td>$202.90 (1TB) & $112.57 (240GB)</td>
+                    <td><a href="https://www.amazon.sg/Crucial-Internal-Compatible-Desktop-Acceleration/dp/B0CCN9NHTC/ref=sr_1_1?crid=22FKJ3DW2MX6F&dib=eyJ2IjoiMSJ9.hpCgTbwpXdoOWhtm2bdDAn6z_QQpKq_-czi6ho3AyuAo_1jJ7tImasdggDQ9G9QAT_B3a1TOKqlKFdODSzKAlsS2BT1yIGPEtw_E384AU4LnJdgipa1vdRdbzgk0RP8SH7ujQcaOzEl4ctNdnBMCoPPGCSP08AHx8zQTsMfb9zQThWNtsF49GFksOd0CoyY2F06mBIGRyJbXwepY5QbI5qwocVhGXrD6Lf1V2OFZZ84g4AlotULbR4ytZ6Ow292borzJNB9ILsWtIFkYDeWZJi2CCUSI8agWkhCG9iJn2QA.PIPBeIiIcAEqq-PJY3j7bnzbxvMfJ-Aqxa44gLsZaiM&dib_tag=se&keywords=ssd%2B2.5&qid=1794752553&sprefix=ssd%2B2%2B%2Caps%2C266&sr=8-1&th=1" target="_blank">Buy your SSD (2.5)</a></td>
+
+                </tr>
+                <tr data-category="HDD">
+                    <td>HDD - Hard Disk Drive</td>
+                    <td>3.5 Inch (Desktop) / 2.5 Inch(Laptop)</td>
+                    <td>$319.12 (5TB) HDD,
+
+                        $144.23 (1TB) -- Portable
+                        $379.70 (3TB) -- Portable
+                        $254.46 (4TB) -- Portable
+
+                        $176.54 (2TB)-- Portable HDD
+                    </td>
+                    <td>80 - 160 MB/s</td>
+                    <td>1TB to 6TB or 16TB</td>
+                    <td><a href="https://www.amazon.sg/Western-Digital-WDBU6Y0020BBK-WESN-Elements-Portable/dp/B06W55K9N6/ref=sr_1_1?crid=36Z5TJ8XLBREZ&dib=eyJ2IjoiMSJ9.lHMEfMej62qnYnaJo6rsSWm5FdEUvY7zr5a1cVBgdez9kWjsborsezCyCaSY1SseR7NWz51X9dt6HEc-gYSh0lW8XVMXyAr-X3RZ3fx5AKCrLQDekGLkaGQ3QkB8kO2yj1gfFGLkoYJ5Lr5ANr_ll6Md1X8hi97Bcgu8KGpTGxTts8WgQWuj-Th9zGKQckTOdrWDymPkO5_5xgL_nxO9i_5QXxq63YSub4EtnvcTMvX8g6G2CeudXF6Z297evBjd3ZMTTlAcFX4VQlAuyFE_XO26VmxT_dBrbjZkrfEnViw.IH_Tq00oRpzrlZ46xaTUJ14q4JnpAsqCcErEk57kYCA&dib_tag=se&keywords=Hard+disk+drive&qid=1794752612&sprefix=hard+disk+dri%2Caps%2C273&sr=8-1" target="_blank">Buy your HDD (Hard Disk Drive)</a></td>
+                </tr>
+            </tbody>
+        </table>
+        <br>
+        <table border="3" style="border-collapse: collapse; margin: 0 auto; min-width: 800px;">
+            <caption>Different Type of Storage Device</caption>
+            <thead>
+                <tr>
+                    <th>Form Factor</th>
+                    <th>Reason and Speed</th>
+                    <th>Best Use Cases</th>
+                </tr>
+            </thead>
+            <tbody>
+               <tr data-category="faq">
+                    <th>M.2 (2280,2242,2230)</th>
+                    <th>Small gumstick-sized circuit board that plugs directly into an M.2 MotherBoard slot (M-Key)</th>
+                    <th>Consumer desktop, Laptops, and  handheld gaming PCs (Like steam Deck which use 2230)</th>
+                </tr>
+                <tr data-category="faq">
+                    <th>PCIe Add-in Card (AIC)</th>
+                    <th>Looks like a short graphics card; plugs directly into a standard PCIe x4/x8/x16 slot</th>
+                    <th>workstation and older desktop lacking M.2 slots; allows massive heatsinks</th>
+                </tr>
+                <tr data-category="faq">
+                    <th></th>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+    <footer>
+        <div class="center">
+            <footer class="site-footer">
+                <h3>SBS6314G Productions</h3>
+                <p>Technology •Computer • Openbve</p>
+                <a href="https://www.youtube.com/@SBS6314G" target="_blank">Visit SBS6314G Youtube Channel</a>
+        </div>
+    </footer>
+</body>
+
+</html>
